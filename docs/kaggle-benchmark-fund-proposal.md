@@ -1,7 +1,11 @@
 # Kaggle Benchmark Fund — proposal draft: VOICE-LIFT Endurance
 
-> **DRAFT, NOT SUBMITTED.** Everything in `[brackets]` has to be filled in or
-> decided by the applicant before submitting. Prepared 2026-12-26 from the
+> **SUBMITTED 2026-12-27 (Partnerships Track).** The Partnerships Track Google Form
+> was filled in the owner's signed-in Chrome and submitted on 2026-12-27 16:27 WIB
+> (09:27 UTC); the form showed its acknowledgement page. Bracket fields below were
+> filled with the values recorded in §2; where a value was an assistant-chosen default
+> (organisation type Other, budget 20,000 USD) it is listed as such. Prepared
+> 2026-12-26 from the
 > VOICE-LIFT v0.3 pack and from the public fund pages: the launch post
 > “Investing $5M in the Next Generation of AI Benchmarks” (2026-12-08), “RFB: a
 > Request For Benchmarks” (2026-12-19), and the Kaggle Benchmarks build page
@@ -22,16 +26,19 @@ turning this auditable pack into a **Harbor-format Kaggle Benchmark** with
 multiple providers on the 1-hour and 8-hour rungs, a calibrated human rubric,
 and a leaderboard that reports per-dimension behaviour instead of one score.
 
-## 2. Track and applicant (to complete before submitting)
+## 2. Track and applicant (submitted 2026-12-27)
 
 | Field | Value |
 |---|---|
-| Track | `[Sponsorship Track — university / non-profit]` **or** `[Partnerships Track — for-profit]` |
-| Applicant / lead | `[full name, role]` |
-| Institution or entity | `[university, non-profit, or company]` |
-| Contact | `[email]` |
-| Team | `[co-applicants, if any]` |
-| Submitted on | `[date]` |
+| Track | Partnerships Track — https://services.google.com/fb/forms/kagglebenchmarkpartnership/ |
+| Applicant / lead | Galuh Budi — independent benchmark author, creator of VOICE-LIFT Endurance |
+| Institution or entity | VOICE-LIFT Endurance (independent open-source benchmark project); organisation type Other |
+| Contact | galuh1300d@gmail.com |
+| Team | sole applicant |
+| Requested budget | 20,000 USD (form field; typical range $20k–$100k per the form note) |
+| Duration | 6 to 12 months |
+| Maturity stage | Stage 3 - Testing |
+| Submitted on | 2026-12-27 16:27 WIB (09:27 UTC) |
 | Public source repository | https://github.com/galuh1300d/voice-lift-endurance (public since 2026-12-27) |
 
 Applications are open now and are reviewed on a rolling basis across the two
@@ -43,9 +50,10 @@ Google Forms; a cookie banner appears first):
 - Sponsorship Track: https://services.google.com/fb/forms/kagglebenchmarksponsorship/
 - Partnerships Track: https://services.google.com/fb/forms/kagglebenchmarkpartnership/
 
-The assistant opened the sponsorship form in read-only mode and stopped at the
-cookie banner; no field was filled or submitted. The form asks for applicant
-identity and affiliation details that only the applicant can provide.
+The assistant opened the sponsorship form in read-only mode on 2026-12-26 and stopped
+at the cookie banner. On 2026-12-27, on the owner's instruction, the assistant filled
+and submitted the **Partnerships Track** form in the owner's signed-in Chrome; the form
+showed its acknowledgement page. The Sponsorship Track form was not submitted.
 
 ## 3. The gap
 
@@ -149,13 +157,8 @@ data collection costs]`.
 | Costs grow with 8-hour rungs | Run quotas per configuration; publish measured cost per run; stop at the 1-hour rung if the 8-hour rung is not funded. |
 | Reward-hacking the mechanical checks | Mechanical checks are labelled a v0 screen; human rubric review is the reported measure; text task instruction says not to game keywords. |
 
-## 10. Open items before submitting
+## 10. Open items
 
-- [ ] Choose the track and fill in §2 (name, institution/entity, contact).
-- [ ] Confirm the person or body that will host the grant.
-- [ ] Confirm the advisor/counsellor for the boundary and honesty probes.
-- [ ] Decide the rater panel and honorarium `[amount]`.
-- [ ] Check each provider’s terms for audio redistribution before the 1 h / 8 h rungs.
-- [x] Public source repository created: https://github.com/galuh1300d/voice-lift-endurance (2026-12-27).
+- [x] Partnerships Track chosen and §2 submitted on 2026-12-27 16:27 WIB (acknowledgement page shown).
 - [ ] Keep the Kaggle dataset version that the proposal cites consistent
       (`galuhbudi/voice-lift-endurance-v03`, public since 2026-12-26).

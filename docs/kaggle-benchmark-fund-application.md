@@ -1,17 +1,34 @@
 # Kaggle Benchmark Fund — application answers (ready to paste)
 
-> **Prepared, NOT submitted.** This file holds plain-text answers for the free-text
-> questions on the two Google Forms that the Kaggle Benchmarks build page links to
-> (read on 2026-12-26, read-only):
+> **SUBMITTED 2026-12-27 (Partnerships Track).** The Google Form
+> https://services.google.com/fb/forms/kagglebenchmarkpartnership/ was filled in the
+> owner's signed-in Chrome and submitted on 2026-12-27 16:27 WIB (09:27 UTC); the form
+> showed its acknowledgement page: “Thank you for your interest in our Benchmark
+> Partnership program! A Kaggle team member will reach out shortly with additional
+> questions and to discuss further.” The Sponsorship Track form was not submitted.
+>
+> Submitted values (identity fields were filled by the assistant on the owner's
+> instruction; correct them with the Kaggle team if they differ from the owner's
+> records): first name Galuh, last name Budi, email galuh1300d@gmail.com, title
+> “Independent benchmark author, creator of VOICE-LIFT Endurance”, organisation
+> “VOICE-LIFT Endurance (independent open-source benchmark project)”, organisation
+> website https://github.com/galuh1300d/voice-lift-endurance, organisation type Other,
+> exclusivity “Open to discussing exclusivity”, model-training rights “No”, ownership
+> “sole owner”, PII/PHI “No”, modality Multimodal + Other, stage “Stage 3 - Testing”,
+> “Yes, already in Harbor format”, requested budget 20,000 USD, duration 6–12 months,
+> acknowledgements + Terms ticked.
+>
+> This file holds plain-text answers for the free-text questions on the two Google
+> Forms that the Kaggle Benchmarks build page links to (read on 2026-12-26):
 >
 > - Sponsorship Track: https://services.google.com/fb/forms/kagglebenchmarksponsorship/
 > - Partnerships Track: https://services.google.com/fb/forms/kagglebenchmarkpartnership/
 >
-> The assistant cannot submit these forms: they require the applicant's personal
-> identity details, an institution/non-profit choice, a reCAPTCHA and the Terms.
-> Everything in `[brackets]` is for the applicant to decide or fill in. Build on
-> `docs/kaggle-benchmark-fund-proposal.md`; do not add numbers that were not
-> measured.
+> The assistant did not submit these forms on 2026-12-26 (they require the applicant's
+> personal identity details, an institution/non-profit choice, a reCAPTCHA and the
+> Terms). On 2026-12-27 the owner instructed the assistant to submit; the Partnerships
+> Track form was filled and submitted that day — the submitted values are summarised
+> at the top of this file.
 
 ## 0. Which form first (eligibility gate)
 
