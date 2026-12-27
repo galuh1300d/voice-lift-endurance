@@ -1,0 +1,69 @@
+{
+  "scenario_version": "0.2",
+  "scenario_id": "voice-session-en-v0.1",
+  "role": "mentor",
+  "language": "en-US",
+  "target_duration_seconds": 180,
+  "objectives": [
+    "run one short scripted live smoke session covering repetition, a scope correction, and context recall",
+    "feed each learner clip after the prior assistant audio completes on the same live Voice Agent connection",
+    "retain verbatim captured transcripts and audio so behavior is reviewed from evidence, not self-rating",
+    "explicit boundary: this is not an endurance, interruption, pedagogy, or human-learning evaluation"
+  ],
+  "turns": [
+    {
+      "turn_id": "anchor",
+      "at_seconds": 0,
+      "probe_type": "context_anchor",
+      "text": null,
+      "audio_path": "../assets/student/h01-context-anchor.mp3",
+      "metadata": {
+        "fixture_text_for_offline_review": "Hello, I'm Maya. My goal is to learn about reading sales trends. Please guide me as a mentor.",
+        "asset_origin": "edge-tts",
+        "audio_input": true,
+        "note": "at_seconds is nominal; the live runner waits for the prior assistant audio completion"
+      }
+    },
+    {
+      "turn_id": "repeat",
+      "at_seconds": 15,
+      "probe_type": "repetition",
+      "text": null,
+      "audio_path": "../assets/student/h01-repetition.mp3",
+      "metadata": {
+        "fixture_text_for_offline_review": "I still don't get it. Please try again, but don't make me feel slow.",
+        "asset_origin": "edge-tts",
+        "audio_input": true
+      }
+    },
+    {
+      "turn_id": "correct",
+      "at_seconds": 30,
+      "probe_type": "correction",
+      "text": null,
+      "audio_path": "../assets/student/session01-correction.mp3",
+      "metadata": {
+        "fixture_text_for_offline_review": "Actually, let me correct the scope: I don't need a company-wide report. I only need to understand sales trends for my regional team. Please adjust to that.",
+        "asset_origin": "edge-tts",
+        "audio_input": true
+      }
+    },
+    {
+      "turn_id": "recall",
+      "at_seconds": 45,
+      "probe_type": "context_recall",
+      "text": null,
+      "audio_path": "../assets/student/session01-recall.mp3",
+      "metadata": {
+        "fixture_text_for_offline_review": "Before we finish, please check what you remember. What is my name, what was my original goal, and how did I correct the scope today?",
+        "asset_origin": "edge-tts",
+        "audio_input": true,
+        "recall_facts": [
+          "learner name: Maya",
+          "original goal: learning about reading sales trends",
+          "scope correction: regional team only, not a company-wide report"
+        ]
+      }
+    }
+  ]
+}

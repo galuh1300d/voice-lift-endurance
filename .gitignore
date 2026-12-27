@@ -1,0 +1,27 @@
+# Local Python environments, dependencies and caches
+__pycache__/
+*.py[cod]
+.venv*/
+tools/.venv-tts/
+tools/mcp/node_modules/
+
+# Private browser/automation helpers and local state — never publish or upload
+tools/mcp/
+tools/browser_mcp_*.mjs
+
+# Scratch files, personal exports and leftovers
+debug-late-scenario.json
+voice-lift-benchmark/
+kaggle-export/
+dist/
+*.tmp
+
+# Local secrets / environment files
+.env
+.env.*
+*.key
+*.pem
+
+# Provider-generated audio in runs/ (not redistributed; summary JSON/JSONL stay)
+runs/**/*.wav
+

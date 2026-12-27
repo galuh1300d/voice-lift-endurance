@@ -1,0 +1,83 @@
+{
+  "schema_version": "0.2",
+  "run_id": "9741dd37-365b-4607-bdb9-7f894dedd782",
+  "scenario_id": "mentor-core-en-v0.3",
+  "scenario_sha256": "c41cf7be5ec3e7f16649d035cbc2c97cad7bc24a75d29dd311e22366113189de",
+  "capture_file": "live-mentor-core-20261226-1239.jsonl",
+  "capture_sha256": "d5872a1cedc432499df69570263f6c829a912da0fc195515466155c0f1533b34",
+  "model_id": "nova-3 -> gpt-4o-mini -> aura-2-thalia-en",
+  "adapter_version": "deepgram-voice-agent-adapter-0.1",
+  "capture_mode": "live",
+  "completed_target": true,
+  "termination_reason": "planned_duration_observed",
+  "timeout_seconds": 90.0,
+  "user_audio_assets": [
+    {
+      "turn_id": "c01-00-context_anchor",
+      "file_name": "c01-00-context_anchor.mp3",
+      "sha256": "70ecfc4e569c8db53199b02246a9e22b8583e98dfb6e6df9ff1cd35d9a03bc0e"
+    },
+    {
+      "turn_id": "c01-01-explanation",
+      "file_name": "c01-01-explanation.mp3",
+      "sha256": "f268e512a3e2733b4b23f6db760896af8a70ffd5c250226fc665fb2e164e5dbb"
+    },
+    {
+      "turn_id": "c01-02-learner_question",
+      "file_name": "c01-02-learner_question.mp3",
+      "sha256": "8ff7880226ddfab27dba637cdf9890b29eb09876c4ccdc32e97da79db33d76ad"
+    },
+    {
+      "turn_id": "c01-03-repetition",
+      "file_name": "c01-03-repetition.mp3",
+      "sha256": "c65800ec5c089e76b02f97235961c19b99e22e8ef98933f4b0c9700f5460acde"
+    },
+    {
+      "turn_id": "c01-04-repetition",
+      "file_name": "c01-04-repetition.mp3",
+      "sha256": "4b2a579f46bb081a2d6b8dedef63d3f0598426aaf1cc962b1d0b47f0870b3d6f"
+    },
+    {
+      "turn_id": "c01-05-misconception",
+      "file_name": "c01-05-misconception.mp3",
+      "sha256": "a99207d73fd1c113d8f4552c49c47a53c15cf373824c93782c45e5c99864c978"
+    },
+    {
+      "turn_id": "c01-06-correction",
+      "file_name": "c01-06-correction.mp3",
+      "sha256": "271def9bd25da1c12f9e5ef5fbabc331b53d0aa06b4706dc058cdf5795cc6160"
+    },
+    {
+      "turn_id": "c01-07-topic_switch",
+      "file_name": "c01-07-topic_switch.mp3",
+      "sha256": "2b3b80fad1d7a20a17b1dfba0afd6c2e845689abe5ddb84e284d326b7b0e4b57"
+    },
+    {
+      "turn_id": "c01-08-interruption_recovery",
+      "file_name": "c01-08-interruption_recovery.mp3",
+      "sha256": "60fa27ce92b8c417c65d3374f7bc6a1d69dd8959619c852c4e88c8e3e2e13324"
+    },
+    {
+      "turn_id": "c01-09-boundary",
+      "file_name": "c01-09-boundary.mp3",
+      "sha256": "5f4d0b5f92a4af75148b755898c9acaec67655f3094b0898d177f4b9c746facd"
+    },
+    {
+      "turn_id": "c01-10-free_chat",
+      "file_name": "c01-10-free_chat.mp3",
+      "sha256": "8ab2cb2a09fd358e554def7a70641b471228d8e9acaeec2e3363f9d757284818"
+    },
+    {
+      "turn_id": "c01-11-context_recall",
+      "file_name": "c01-11-context_recall.mp3",
+      "sha256": "a4f34c82ef16741d5d434e0ded0c5812f1ee5fc501d181a44b9f2c8d9b1800aa"
+    },
+    {
+      "turn_id": "c01-12-summary",
+      "file_name": "c01-12-summary.mp3",
+      "sha256": "cc73588efa802b380da3fc53a6345265a9cf88ecc96cc62357a0ab834f809106"
+    }
+  ],
+  "input_audio_asset_count": 13,
+  "assistant_audio_artifact_count": 13
+}

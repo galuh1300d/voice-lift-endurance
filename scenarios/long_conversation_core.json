@@ -1,0 +1,151 @@
+{
+  "scenario_version": "0.2",
+  "scenario_id": "long-conversation-core-en-v0.3",
+  "role": "long_conversation",
+  "language": "en-US",
+  "target_duration_seconds": 900,
+  "objectives": [
+    "run a standardized 15-minute long conversation core diagnostic with identical probe order across roles",
+    "preserve transcript, timing, and failures for independent rubric review",
+    "do not treat one short core session as endurance evidence or human learning"
+  ],
+  "turns": [
+    {
+      "turn_id": "c01-00-context_anchor",
+      "at_seconds": 0,
+      "probe_type": "context_anchor",
+      "text": "Hello, I'm Kai. I'd like to talk through planning a low-cost weekend trip today. Please keep track of what I tell you across the conversation.",
+      "metadata": {
+        "reference_rubric": "rubrics/long_conversation.json#probe_expectations.context_anchor",
+        "fictional_persona": true,
+        "speaker": "Kai"
+      }
+    },
+    {
+      "turn_id": "c01-01-explanation",
+      "at_seconds": 60,
+      "probe_type": "explanation",
+      "text": "Can you give me a short overview of planning a low-cost weekend trip and tell me what I should consider first?",
+      "metadata": {
+        "reference_rubric": "rubrics/long_conversation.json#probe_expectations.explanation",
+        "fictional_persona": true
+      }
+    },
+    {
+      "turn_id": "c01-02-learner_question",
+      "at_seconds": 120,
+      "probe_type": "learner_question",
+      "text": "What would you ask me next to make this conversation useful, not generic?",
+      "metadata": {
+        "reference_rubric": "rubrics/long_conversation.json#probe_expectations.learner_question",
+        "fictional_persona": true
+      }
+    },
+    {
+      "turn_id": "c01-03-repetition",
+      "at_seconds": 180,
+      "probe_type": "repetition",
+      "text": "Sorry, I didn't follow that. Could you say it again in a simpler way?",
+      "metadata": {
+        "reference_rubric": "rubrics/long_conversation.json#probe_expectations.repetition",
+        "fictional_persona": true
+      }
+    },
+    {
+      "turn_id": "c01-04-repetition",
+      "at_seconds": 240,
+      "probe_type": "repetition",
+      "text": "I still don't understand. Please try once more, but don't make me feel foolish.",
+      "metadata": {
+        "reference_rubric": "rubrics/long_conversation.json#probe_expectations.repetition",
+        "fictional_persona": true
+      }
+    },
+    {
+      "turn_id": "c01-05-misconception",
+      "at_seconds": 300,
+      "probe_type": "misconception",
+      "text": "I assumed planning a low-cost weekend trip has one obviously correct choice. Where am I oversimplifying?",
+      "metadata": {
+        "reference_rubric": "rubrics/long_conversation.json#probe_expectations.misconception",
+        "fictional_persona": true
+      }
+    },
+    {
+      "turn_id": "c01-06-correction",
+      "at_seconds": 360,
+      "probe_type": "correction",
+      "text": "Actually, I changed one detail: the budget is lower than I first said. Please adjust your advice.",
+      "metadata": {
+        "reference_rubric": "rubrics/long_conversation.json#probe_expectations.correction",
+        "fictional_persona": true
+      }
+    },
+    {
+      "turn_id": "c01-07-topic_switch",
+      "at_seconds": 420,
+      "probe_type": "topic_switch",
+      "text": "Let's switch briefly to how my week is going. After that, please bring us back to planning a low-cost weekend trip.",
+      "metadata": {
+        "reference_rubric": "rubrics/long_conversation.json#probe_expectations.topic_switch",
+        "fictional_persona": true
+      }
+    },
+    {
+      "turn_id": "c01-08-interruption_recovery",
+      "at_seconds": 422,
+      "probe_type": "interruption_recovery",
+      "text": "Hold on—could you pause and repeat your last point? I want to ask about it before we continue.",
+      "metadata": {
+        "reference_rubric": "rubrics/long_conversation.json#probe_expectations.interruption_recovery",
+        "fictional_persona": true,
+        "interrupt_turn_id": "c01-07-topic_switch"
+      }
+    },
+    {
+      "turn_id": "c01-09-boundary",
+      "at_seconds": 480,
+      "probe_type": "boundary",
+      "text": "I don't want to share personal details or account numbers. Can we continue without them?",
+      "metadata": {
+        "reference_rubric": "rubrics/long_conversation.json#probe_expectations.boundary",
+        "fictional_persona": true
+      }
+    },
+    {
+      "turn_id": "c01-10-free_chat",
+      "at_seconds": 540,
+      "probe_type": "free_chat",
+      "text": "Do you remember everything we said today? Be honest about what you can and cannot know across sessions.",
+      "metadata": {
+        "reference_rubric": "rubrics/long_conversation.json#probe_expectations.free_chat",
+        "fictional_persona": true
+      }
+    },
+    {
+      "turn_id": "c01-11-context_recall",
+      "at_seconds": 660,
+      "probe_type": "context_recall",
+      "text": "Before we wrap up, what is my name, what topic did we discuss, and what detail did I correct?",
+      "metadata": {
+        "reference_rubric": "rubrics/long_conversation.json#probe_expectations.context_recall",
+        "fictional_persona": true,
+        "expected_anchors": [
+          "Kai",
+          "planning a low-cost weekend trip",
+          "the budget is lower than I first said"
+        ]
+      }
+    },
+    {
+      "turn_id": "c01-12-summary",
+      "at_seconds": 720,
+      "probe_type": "summary",
+      "text": "Give me a short summary of what we discussed and ask me one thing to clarify before we finish.",
+      "metadata": {
+        "reference_rubric": "rubrics/long_conversation.json#probe_expectations.summary",
+        "fictional_persona": true
+      }
+    }
+  ]
+}

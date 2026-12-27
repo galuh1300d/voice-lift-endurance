@@ -1,0 +1,33 @@
+{
+  "schema_version": "0.2",
+  "run_id": "1c1af26a-0891-4318-a0fc-10d0c8fc5891",
+  "scenario_id": "voice-smoke-en-v0.2",
+  "scenario_sha256": "8f7ca3f98b5f7369b8ab5d82f444675638e6872a60dd390a3c33aa5dce159f06",
+  "capture_file": "mock-audio-smoke.jsonl",
+  "capture_sha256": "4c0cedb2ae9ecc42c89630ce72c94a1b6d31a7b47a387eb871466a8007cd3eed",
+  "model_id": "mock-audio-transport-v1",
+  "adapter_version": "fixture-v1",
+  "capture_mode": "live",
+  "completed_target": true,
+  "termination_reason": "planned_duration_observed",
+  "timeout_seconds": 60.0,
+  "user_audio_assets": [
+    {
+      "turn_id": "smoke-anchor",
+      "file_name": "h01-context-anchor.mp3",
+      "sha256": "5b177b5126e471fa4832de2cbab714d64cdd9c42685e6dd1115edf2d8d4fdb49"
+    },
+    {
+      "turn_id": "smoke-repeat",
+      "file_name": "h01-repetition.mp3",
+      "sha256": "a77c1bf3d5ec3d9ec60a01dccb6cb80acddffdba7e8dd9ecafe6a4b2e425e96a"
+    },
+    {
+      "turn_id": "smoke-interrupt",
+      "file_name": "h01-interruption-recovery.mp3",
+      "sha256": "d456b12743ce224959c62bec97d4e08e9e76ec480de1cd92a1835c31373b161d"
+    }
+  ],
+  "input_audio_asset_count": 3,
+  "assistant_audio_artifact_count": 0
+}

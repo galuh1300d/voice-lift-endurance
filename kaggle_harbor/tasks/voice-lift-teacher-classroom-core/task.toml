@@ -1,0 +1,41 @@
+schema_version = "1.4"
+artifacts = ["/app/out/session.jsonl"]
+
+[task]
+name = "voicelift/teacher-classroom-core-text"
+description = "Text-only Harbor adaptation of the VOICE-LIFT v0.3 teacher_classroom core diagnostic: answer 13 scripted student probes as a patient classroom teacher. The verifier is a mechanical conformance screen derived from explicit rubric red lines, not a quality score."
+keywords = ["voice-lift", "teaching", "teacher-classroom", "probe-sequence", "long-session", "text-only"]
+
+[[task.authors]]
+name = "VOICE-LIFT Benchmark contributors"
+
+[metadata]
+author_name = "VOICE-LIFT Benchmark contributors"
+author_email = "unknown"
+difficulty = "medium"
+category = "education"
+tags = ["voice-ai", "teaching", "teacher-classroom", "rubric", "text-only-adaptation"]
+expert_time_estimate_min = 10.0
+junior_time_estimate_min = 15.0
+voice_lift_pack_version = "0.3"
+adaptation = "text_only_harbor_v0_experimental"
+scenario_id = "teacher-classroom-core-en-v0.3"
+
+[verifier]
+timeout_sec = 600.0
+environment_mode = "separate"
+
+[verifier.env]
+
+[agent]
+timeout_sec = 900.0
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 600.0
+os = "linux"
+mcp_servers = []
+
+[environment.env]
+
+[solution.env]

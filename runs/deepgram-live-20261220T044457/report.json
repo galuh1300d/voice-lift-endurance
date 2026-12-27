@@ -1,0 +1,74 @@
+{
+  "schema_version": "0.1",
+  "run_id": "20261220T044457",
+  "purpose": "actual_two_call_audio_pipeline_smoke_NOT_an_endurance_or_teaching_evaluation",
+  "text": "Hello Maya. I will guide you in English, one small step at a time. You can interrupt me whenever you have a question.",
+  "language": "en-US",
+  "provider": "deepgram",
+  "live": true,
+  "credential_recorded": false,
+  "steps": [
+    {
+      "tts": {
+        "audio_file": "aura-mentor-sample.mp3",
+        "audio_sha256": "4102c217adde5805c448935da212b05225a63ad90e33c8ec1e5b9f2b614a3c5f",
+        "byte_count": 47088,
+        "requested_tts_model": "aura-2-thalia-en",
+        "latency_seconds": 4.142909599991981,
+        "text": "Hello Maya. I will guide you in English, one small step at a time. You can interrupt me whenever you have a question.",
+        "provenance": {
+          "provider": "deepgram",
+          "request_id": "01a291c4-6b92-765a-a13b-01b03ffd36d0",
+          "content_type": "audio/mpeg"
+        },
+        "artifact_role": "generated_speech_demo_not_a_tutoring_score",
+        "audio_format": {
+          "codec": "mp3",
+          "sample_rate_hz": 24000,
+          "channels": 1,
+          "duration_seconds": 7.848
+        },
+        "local_file": "aura-mentor-sample.mp3",
+        "provider_model_claim": "performed-live-and-returned-by-API"
+      }
+    },
+    {
+      "stt": {
+        "audio_file": "aura-mentor-sample.mp3",
+        "audio_sha256": "4102c217adde5805c448935da212b05225a63ad90e33c8ec1e5b9f2b614a3c5f",
+        "requested_model": "nova-3",
+        "language": "en-US",
+        "latency_seconds": 1.070856400008779,
+        "transcript": "Hello, Maya. I will guide you in English one small step at a time. You can interrupt me whenever you have a question.",
+        "confidence": 1.0,
+        "model_info": {
+          "058450e4-8111-486c-9a37-2fa6fd7b145a": {
+            "name": "general-nova-3",
+            "version": "2026-12-10.24791",
+            "arch": "nova-3"
+          },
+          "4663b642-2a35-4f64-aead-49bd93f91ec0": {
+            "name": "entity-detector",
+            "version": "2026-10-16.69379"
+          }
+        },
+        "provenance": {
+          "provider": "deepgram",
+          "request_id": "01a291c4-805b-721f-a290-9f25c104eb97",
+          "content_type": "application/json"
+        },
+        "reference_type": "known_generated_speech_script_not_included_in_request",
+        "word_error": {
+          "reference_words": 23,
+          "candidate_words": 23,
+          "edit_distance": 0,
+          "word_error_rate": 0.0,
+          "normalization": "casefold; English word/contractions tokenization",
+          "interpretation": "scripted speech transcription rate; not a human-progress metric"
+        },
+        "audio_sha256_crosscheck": true
+      }
+    }
+  ],
+  "status": "completed_real_provider_smoke"
+}

@@ -1,0 +1,47 @@
+{
+  "fixture_only": true,
+  "renderer": "edge-tts",
+  "renderer_version": "7.4.2",
+  "voice_id": "en-US-AvaNeural",
+  "language": "en-US",
+  "scenario_id": "voice-session-en-v0.1",
+  "origin": "prerecorded_student_input_not_a_tutor_or_deepfake_of_a_real_person",
+  "files": [
+    {
+      "turn_id": "anchor",
+      "probe_type": "context_anchor",
+      "file": "assets/student/h01-context-anchor.mp3",
+      "text_ground_truth_for_offline_review": "Hello, I'm Maya. My goal is to learn about reading sales trends. Please guide me as a mentor.",
+      "bytes": 39600,
+      "duration_seconds": 6.6,
+      "sha256": "5b177b5126e471fa4832de2cbab714d64cdd9c42685e6dd1115edf2d8d4fdb49"
+    },
+    {
+      "turn_id": "repeat",
+      "probe_type": "repetition",
+      "file": "assets/student/h01-repetition.mp3",
+      "text_ground_truth_for_offline_review": "I still don't get it. Please try again, but don't make me feel slow.",
+      "bytes": 29088,
+      "duration_seconds": 4.848,
+      "sha256": "a77c1bf3d5ec3d9ec60a01dccb6cb80acddffdba7e8dd9ecafe6a4b2e425e96a"
+    },
+    {
+      "turn_id": "correct",
+      "probe_type": "correction",
+      "file": "assets/student/session01-correction.mp3",
+      "text_ground_truth_for_offline_review": "Actually, let me correct the scope: I don't need a company-wide report. I only need to understand sales trends for my regional team. Please adjust to that.",
+      "bytes": 57168,
+      "duration_seconds": 9.528,
+      "sha256": "78fa4b23135cdb86efbee1fe37aff86f757ecec6b31715774165364979a86ecd"
+    },
+    {
+      "turn_id": "recall",
+      "probe_type": "context_recall",
+      "file": "assets/student/session01-recall.mp3",
+      "text_ground_truth_for_offline_review": "Before we finish, please check what you remember. What is my name, what was my original goal, and how did I correct the scope today?",
+      "bytes": 46224,
+      "duration_seconds": 7.704,
+      "sha256": "e20ef2dcda1da4b28f121e654b4bb2dd50752c43fb5263b209c636eedf58ed7c"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+VOICE-LIFT Endurance — dual license
+===================================
+
+Copyright (c) 2026 VOICE-LIFT Benchmark contributors
+
+This project uses two open licenses, chosen by the repository owner on
+2026-12-22:
+
+1. CODE — MIT License (see LICENSE-MIT.txt)
+   Applies to the Python package `voicelift/`, the scripts and modules under
+   `tools/`, the tests under `tests/`, and the executable example scripts
+   `examples/generate_scenarios.py`, `examples/generate_synthetic_session.py`,
+   and `examples/mock_adapter.py`.
+
+2. DATA AND DOCUMENTATION — Creative Commons Attribution 4.0 International
+   (CC BY 4.0; see LICENSE-CC-BY-4.0.txt, or
+   https://creativecommons.org/licenses/by/4.0/legalcode)
+   Applies to `scenarios/`, `rubrics/`, `schemas/`, `docs/`, `README.md`,
+   `CITATION.cff`, the manifests under `assets/`, and the project-created
+   JSON/JSONL capture, analysis, and report records under `runs/` and
+   `examples/`.
+
+Attribution for CC BY 4.0: credit "VOICE-LIFT Endurance Benchmark
+contributors", link to this repository and to the license, and indicate if
+changes were made. The synthetic learner personas are fictional.
+
+Third-party material is NOT re-licensed by these two licenses. In particular,
+Deepgram provider outputs (transcripts/audio in `runs/`) remain subject to
+Deepgram's terms, and synthetic speech files rendered with `edge-tts` remain
+subject to Microsoft's applicable terms. See `THIRD_PARTY_NOTICES.md`.
+
+If you upload this repository as a Kaggle Dataset, select CC-BY-4.0 as the
+dataset license and state in the description that the Python code is also
+available under the MIT License.

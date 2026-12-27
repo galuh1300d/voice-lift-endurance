@@ -1,0 +1,25 @@
+{"elapsed_ms": 0, "event": "local_stage", "stage": "input_decoding"}
+{"elapsed_ms": 2080, "event": "input_decoded", "pcm_bytes": 316800}
+{"elapsed_ms": 2083, "event": "local_stage", "stage": "connection"}
+{"elapsed_ms": 6815, "event": "ignored_protocol_event", "type": "Welcome"}
+{"elapsed_ms": 6818, "event": "local_stage", "stage": "applying_settings"}
+{"elapsed_ms": 7152, "event": "settings_applied"}
+{"elapsed_ms": 8576, "event": "user_started_speaking"}
+{"elapsed_ms": 8884, "event": "ignored_protocol_event", "type": "LatencyReport"}
+{"elapsed_ms": 8889, "event": "conversation_text", "role": "user", "behavior": "default", "text": "Hello. I'm Maya."}
+{"elapsed_ms": 8895, "event": "ignored_protocol_event", "type": "History"}
+{"elapsed_ms": 9335, "event": "ignored_protocol_event", "type": "LatencyReport"}
+{"elapsed_ms": 9338, "event": "ignored_protocol_event", "type": "LatencyReport"}
+{"elapsed_ms": 9780, "event": "user_started_speaking"}
+{"elapsed_ms": 11889, "event": "ignored_protocol_event", "type": "LatencyReport"}
+{"elapsed_ms": 11892, "event": "conversation_text", "role": "user", "behavior": "default", "text": "My goal is to learn about reading sales trends."}
+{"elapsed_ms": 11895, "event": "ignored_protocol_event", "type": "History"}
+{"elapsed_ms": 12262, "event": "ignored_protocol_event", "type": "LatencyReport"}
+{"elapsed_ms": 12266, "event": "ignored_protocol_event", "type": "LatencyReport"}
+{"elapsed_ms": 12674, "event": "user_started_speaking"}
+{"elapsed_ms": 14054, "event": "ignored_protocol_event", "type": "LatencyReport"}
+{"elapsed_ms": 14058, "event": "conversation_text", "role": "user", "behavior": "default", "text": "Please guide me as a mentor."}
+{"elapsed_ms": 14061, "event": "ignored_protocol_event", "type": "History"}
+{"elapsed_ms": 14259, "event": "ignored_protocol_event", "type": "LatencyReport"}
+{"elapsed_ms": 14261, "event": "ignored_protocol_event", "type": "LatencyReport"}
+{"elapsed_ms": 26168, "event": "provider_error", "event_type": "Error", "code": "CLIENT_MESSAGE_TIMEOUT", "description": "We did not receive audio within our timeout. Please make sure you are sending binary messages containing user speech."}

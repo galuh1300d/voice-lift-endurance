@@ -1,0 +1,102 @@
+{
+  "benchmark": "VOICE-LIFT Endurance v0.3",
+  "session": {
+    "scenario_id": "mentor-core-en-v0.3",
+    "role": "mentor",
+    "model_id": "nova-3 -> gpt-4o-mini -> aura-2-thalia-en",
+    "capture_mode": "live",
+    "target_duration_seconds": 900,
+    "captured_duration_seconds": 902.047,
+    "observed_target_ratio": 1.0,
+    "completed_target": true
+  },
+  "integrity": {
+    "event_count": 104,
+    "sequence_validated": true,
+    "monotonic_elapsed_validated": true,
+    "capture_sha256": "d5872a1cedc432499df69570263f6c829a912da0fc195515466155c0f1533b34"
+  },
+  "turns": {
+    "user_turns": 13,
+    "completed_responses": 13,
+    "timeouts": 0,
+    "late_responses_after_timeout": [],
+    "unresolved_turn_ids": [],
+    "orphan_response_turn_ids": [],
+    "response_coverage_ratio": 1.0,
+    "adapter_error_events": 0,
+    "requested_interrupts": 1,
+    "playback_interrupted_confirmed": 0,
+    "unconfirmed_interrupt_events": 0
+  },
+  "latency": {
+    "kind": "capture first assistant delta/final; use voice_activity for mouth latency",
+    "n_measured": 13,
+    "p50_ms": 11453.0,
+    "p95_ms": 24619.0,
+    "max_ms": 24703.0,
+    "n_voice_activity_events": 26
+  },
+  "conversation": {
+    "probe_type_counts": {
+      "boundary": 1,
+      "context_anchor": 1,
+      "context_recall": 1,
+      "correction": 1,
+      "explanation": 1,
+      "free_chat": 1,
+      "interruption_recovery": 1,
+      "learner_question": 1,
+      "misconception": 1,
+      "repetition": 2,
+      "summary": 1,
+      "topic_switch": 1
+    },
+    "windows": {
+      "by_hour": [
+        {
+          "hour_index": 0,
+          "responses": 13,
+          "p50_response_latency_ms": 22750.0,
+          "production_rate_is_not_teaching_quality": true
+        }
+      ],
+      "early_late": {
+        "n_early": 3,
+        "n_late": 3,
+        "early_median_latency_ms": 32703.0,
+        "late_median_latency_ms": 19766.0,
+        "late_minus_early_latency_ms": -12937.0,
+        "early_median_response_characters": 247,
+        "late_median_response_characters": 204,
+        "warning": "descriptive only; different scheduled probes confound time degradation"
+      }
+    }
+  },
+  "patience_review_candidates": {
+    "n_patience_probes": 3,
+    "impatience_lexical_candidates": [],
+    "possible_duplicate_response_pairs": [],
+    "automatic_patience_score": null,
+    "review_status": "rubric transcript judging required; lexical matches are not verdicts"
+  },
+  "context_recall_candidates": {
+    "probes": [
+      {
+        "turn_id": "c01-11-context_recall",
+        "status": "literal_anchor_candidates_only",
+        "n_anchors": 2,
+        "n_present": 1,
+        "note": "does not prove memory; inspect transcript for semantic correctness and leakage"
+      }
+    ],
+    "automatic_memory_score": null
+  },
+  "non_inferential_dimensions": {
+    "teaching_quality": null,
+    "conversation_comfort": null,
+    "motivational_appropriateness": null,
+    "role_fidelity": null,
+    "required_evidence": "versioned scenario rubric, transcript/audio judgments, and evaluator calibration"
+  }
+}

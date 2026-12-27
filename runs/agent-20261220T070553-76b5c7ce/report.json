@@ -1,0 +1,141 @@
+{
+  "schema_version": "0.1",
+  "provider": "deepgram-sdk",
+  "sdk_version": "7.24.0",
+  "role": "one_live_voice_agent_turn_not_an_endurance_or_pedagogical_claim",
+  "status": "incomplete",
+  "requested_models": {
+    "stt": "nova-3",
+    "llm": "gpt-4o-mini",
+    "tts": "aura-2-thalia-en"
+  },
+  "audio_constraints": {
+    "sample_rate": 24000,
+    "channels": 1,
+    "encoding": "linear16",
+    "container": "none"
+  },
+  "input": {
+    "file": "h01-context-anchor.mp3",
+    "sha256": "5b177b5126e471fa4832de2cbab714d64cdd9c42685e6dd1115edf2d8d4fdb49",
+    "source": "preexisting_synthetic_actor_fixture"
+  },
+  "output": [],
+  "events": [
+    {
+      "elapsed_ms": 5090,
+      "event": "ignored_protocol_event",
+      "type": "Welcome"
+    },
+    {
+      "elapsed_ms": 5429,
+      "event": "settings_applied"
+    },
+    {
+      "elapsed_ms": 6911,
+      "event": "user_started_speaking"
+    },
+    {
+      "elapsed_ms": 7214,
+      "event": "ignored_protocol_event",
+      "type": "LatencyReport"
+    },
+    {
+      "elapsed_ms": 7215,
+      "event": "conversation_text",
+      "role": "user",
+      "behavior": "default",
+      "text": "Hello. I'm Maya."
+    },
+    {
+      "elapsed_ms": 7217,
+      "event": "ignored_protocol_event",
+      "type": "History"
+    },
+    {
+      "elapsed_ms": 7981,
+      "event": "ignored_protocol_event",
+      "type": "LatencyReport"
+    },
+    {
+      "elapsed_ms": 7982,
+      "event": "ignored_protocol_event",
+      "type": "LatencyReport"
+    },
+    {
+      "elapsed_ms": 8107,
+      "event": "user_started_speaking"
+    },
+    {
+      "elapsed_ms": 10226,
+      "event": "ignored_protocol_event",
+      "type": "LatencyReport"
+    },
+    {
+      "elapsed_ms": 10227,
+      "event": "conversation_text",
+      "role": "user",
+      "behavior": "default",
+      "text": "My goal is to learn about reading sales trends."
+    },
+    {
+      "elapsed_ms": 10227,
+      "event": "ignored_protocol_event",
+      "type": "History"
+    },
+    {
+      "elapsed_ms": 10633,
+      "event": "ignored_protocol_event",
+      "type": "LatencyReport"
+    },
+    {
+      "elapsed_ms": 10634,
+      "event": "ignored_protocol_event",
+      "type": "LatencyReport"
+    },
+    {
+      "elapsed_ms": 11006,
+      "event": "user_started_speaking"
+    },
+    {
+      "elapsed_ms": 12125,
+      "event": "ignored_protocol_event",
+      "type": "LatencyReport"
+    },
+    {
+      "elapsed_ms": 12126,
+      "event": "conversation_text",
+      "role": "user",
+      "behavior": "default",
+      "text": "Please guide me as a mentor."
+    },
+    {
+      "elapsed_ms": 12126,
+      "event": "ignored_protocol_event",
+      "type": "History"
+    },
+    {
+      "elapsed_ms": 12807,
+      "event": "ignored_protocol_event",
+      "type": "LatencyReport"
+    },
+    {
+      "elapsed_ms": 12808,
+      "event": "ignored_protocol_event",
+      "type": "LatencyReport"
+    },
+    {
+      "elapsed_ms": 24505,
+      "event": "provider_error",
+      "code": "Error"
+    }
+  ],
+  "error": "Error",
+  "recorded_at": "2026-12-20T07:07:35.525627+00:00",
+  "credential_recorded": false,
+  "notes": [
+    "SettingsApplied was awaited before streaming.",
+    "AgentAudioDone marks server audio completion, not verified user hearing.",
+    "A 0.5s trailing silence is declared, not teaching/user-speech time."
+  ]
+}

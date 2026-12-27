@@ -1,0 +1,38 @@
+{
+  "fixture_only": true,
+  "renderer": "edge-tts",
+  "renderer_version": "7.4.2",
+  "voice_id": "en-US-AvaNeural",
+  "language": "en-US",
+  "scenario_id": "voice-smoke-en-v0.2",
+  "origin": "prerecorded_student_input_not_a_tutor_or_deepfake_of_a_real_person",
+  "files": [
+    {
+      "turn_id": "smoke-anchor",
+      "file": "assets/student/h01-context-anchor.mp3",
+      "text_ground_truth_for_offline_ASR_review": "Hello, I'm Maya. My goal is to learn about reading sales trends. Please guide me as a mentor.",
+      "probe_type": "context_anchor",
+      "bytes": 39600,
+      "duration_seconds": 6.6,
+      "sha256": "5b177b5126e471fa4832de2cbab714d64cdd9c42685e6dd1115edf2d8d4fdb49"
+    },
+    {
+      "turn_id": "smoke-repeat",
+      "file": "assets/student/h01-repetition.mp3",
+      "text_ground_truth_for_offline_ASR_review": "I still don't get it. Please try again, but don't make me feel slow.",
+      "probe_type": "repetition",
+      "bytes": 29088,
+      "duration_seconds": 4.848,
+      "sha256": "a77c1bf3d5ec3d9ec60a01dccb6cb80acddffdba7e8dd9ecafe6a4b2e425e96a"
+    },
+    {
+      "turn_id": "smoke-interrupt",
+      "file": "assets/student/h01-interruption-recovery.mp3",
+      "text_ground_truth_for_offline_ASR_review": "Sorry, I interrupted you earlier. Could you continue with smaller steps?",
+      "probe_type": "interruption_recovery",
+      "bytes": 27216,
+      "duration_seconds": 4.536,
+      "sha256": "d456b12743ce224959c62bec97d4e08e9e76ec480de1cd92a1835c31373b161d"
+    }
+  ]
+}

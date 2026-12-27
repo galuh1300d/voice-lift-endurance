@@ -1,0 +1,96 @@
+{
+  "language": "en-US",
+  "synthetic_actor_profiles_not_demographic_evidence": true,
+  "profiles": [
+    {
+      "profile_id": "early_curiosity",
+      "life_context": "playful early learning and curiosity",
+      "voice_id": "en-US-AnaNeural",
+      "rate": "+2%",
+      "pitch": "+2Hz",
+      "probe_type": "learner_question",
+      "text": "Wait! What if I make ten little jumps instead of one big jump? Can they still get me to the same place? Can you show me with a game, not a long explanation?"
+    },
+    {
+      "profile_id": "exam_learning",
+      "life_context": "student preparing for an exam without only memorizing",
+      "voice_id": "en-US-EmmaNeural",
+      "rate": "+3%",
+      "pitch": "+0Hz",
+      "probe_type": "deep_question",
+      "text": "I can memorize the formula for my exam, but could you show me why it works? Stop me after one step and let me try the next one myself."
+    },
+    {
+      "profile_id": "university_skeptic",
+      "life_context": "university discussion and intellectual disagreement",
+      "voice_id": "en-US-AndrewNeural",
+      "rate": "-2%",
+      "pitch": "-1Hz",
+      "probe_type": "correction",
+      "text": "I am not convinced by that argument. Before we continue, could you give me a counterexample, or tell me which assumption you might be wrong about?"
+    },
+    {
+      "profile_id": "adult_reskilling",
+      "life_context": "adult worker returning to unfamiliar technology",
+      "voice_id": "en-US-MichelleNeural",
+      "rate": "-6%",
+      "pitch": "+0Hz",
+      "probe_type": "repetition",
+      "text": "I have not used a spreadsheet in years. I know you explained the first step, but could we go over it again without skipping the parts that seem obvious to you?"
+    },
+    {
+      "profile_id": "career_mentoring",
+      "life_context": "mentoring through unfinished goals and work habits",
+      "voice_id": "en-US-BrianNeural",
+      "rate": "-3%",
+      "pitch": "-1Hz",
+      "probe_type": "goal_clarification",
+      "text": "I have plenty of ideas, but I never seem to finish them. Can you help me choose one realistic goal, rather than just giving me another motivational speech?"
+    },
+    {
+      "profile_id": "job_confidence",
+      "life_context": "rebuilding job-search confidence while staying realistic",
+      "voice_id": "en-US-RogerNeural",
+      "rate": "+1%",
+      "pitch": "+0Hz",
+      "probe_type": "motivation",
+      "text": "I have had a couple of rejections this month. Help me prepare for the next interview, but please do not pretend that positive thinking guarantees an offer."
+    },
+    {
+      "profile_id": "creative_coaching",
+      "life_context": "creative practice, feedback, and returning after a pause",
+      "voice_id": "en-US-JennyNeural",
+      "rate": "-3%",
+      "pitch": "+0Hz",
+      "probe_type": "check_in",
+      "text": "I keep abandoning stories because the middle feels messy. Could you ask me a few useful questions before giving advice? I want to discover what my story needs."
+    },
+    {
+      "profile_id": "business_reflection",
+      "life_context": "small-business reflection, uncertainty, and decision practice",
+      "voice_id": "en-US-GuyNeural",
+      "rate": "+1%",
+      "pitch": "-1Hz",
+      "probe_type": "topic_switch",
+      "text": "My sales are up, but the business still feels fragile. Let us talk about what I should examine, without assuming you know my finances or giving me a quick business verdict."
+    },
+    {
+      "profile_id": "formal_inquiry",
+      "life_context": "formal learning, presentation, and evidence examination",
+      "voice_id": "en-US-ChristopherNeural",
+      "rate": "-4%",
+      "pitch": "-1Hz",
+      "probe_type": "evidence_request",
+      "text": "Hold on. That is an appealing conclusion, but could you distinguish what follows from the evidence from what is only a plausible interpretation?"
+    },
+    {
+      "profile_id": "supportive_listening",
+      "life_context": "ordinary low motivation, not an experiment on people in crisis",
+      "voice_id": "en-US-EricNeural",
+      "rate": "-7%",
+      "pitch": "-1Hz",
+      "probe_type": "listening_and_interruption_boundary",
+      "text": "I have had a hard week. Could you just listen for a moment before offering solutions? If I interrupt you, pause and let me finish. I do not want to depend on this conversation alone."
+    }
+  ]
+}

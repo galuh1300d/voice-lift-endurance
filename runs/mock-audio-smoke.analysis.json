@@ -1,0 +1,85 @@
+{
+  "benchmark": "VOICE-LIFT Endurance v0.2",
+  "session": {
+    "scenario_id": "voice-smoke-en-v0.2",
+    "role": "mentor",
+    "model_id": "mock-audio-transport-v1",
+    "capture_mode": "live",
+    "target_duration_seconds": 12,
+    "captured_duration_seconds": 12.031,
+    "observed_target_ratio": 1.0,
+    "completed_target": true
+  },
+  "integrity": {
+    "event_count": 11,
+    "sequence_validated": true,
+    "monotonic_elapsed_validated": true,
+    "capture_sha256": "4c0cedb2ae9ecc42c89630ce72c94a1b6d31a7b47a387eb871466a8007cd3eed"
+  },
+  "turns": {
+    "user_turns": 3,
+    "completed_responses": 3,
+    "timeouts": 0,
+    "late_responses_after_timeout": [],
+    "unresolved_turn_ids": [],
+    "orphan_response_turn_ids": [],
+    "response_coverage_ratio": 1.0,
+    "adapter_error_events": 0,
+    "requested_interrupts": 1,
+    "playback_interrupted_confirmed": 0,
+    "unconfirmed_interrupt_events": 0
+  },
+  "latency": {
+    "kind": "capture first assistant delta/final; use voice_activity for mouth latency",
+    "n_measured": 3,
+    "p50_ms": 0.0,
+    "p95_ms": 647.0999999999999,
+    "max_ms": 719.0,
+    "n_voice_activity_events": 0
+  },
+  "conversation": {
+    "probe_type_counts": {
+      "context_anchor": 1,
+      "interruption_recovery": 1,
+      "repetition": 1
+    },
+    "windows": {
+      "by_hour": [
+        {
+          "hour_index": 0,
+          "responses": 3,
+          "p50_response_latency_ms": 0.0,
+          "production_rate_is_not_teaching_quality": true
+        }
+      ],
+      "early_late": {
+        "n_early": 1,
+        "n_late": 1,
+        "early_median_latency_ms": 735.0,
+        "late_median_latency_ms": 0.0,
+        "late_minus_early_latency_ms": -735.0,
+        "early_median_response_characters": 78,
+        "late_median_response_characters": 81,
+        "warning": "descriptive only; different scheduled probes confound time degradation"
+      }
+    }
+  },
+  "patience_review_candidates": {
+    "n_patience_probes": 1,
+    "impatience_lexical_candidates": [],
+    "possible_duplicate_response_pairs": [],
+    "automatic_patience_score": null,
+    "review_status": "rubric transcript judging required; lexical matches are not verdicts"
+  },
+  "context_recall_candidates": {
+    "probes": [],
+    "automatic_memory_score": null
+  },
+  "non_inferential_dimensions": {
+    "teaching_quality": null,
+    "conversation_comfort": null,
+    "motivational_appropriateness": null,
+    "role_fidelity": null,
+    "required_evidence": "versioned scenario rubric, transcript/audio judgments, and evaluator calibration"
+  }
+}

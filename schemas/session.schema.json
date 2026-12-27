@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "VOICE-LIFT Endurance JSONL event",
+  "description": "One event per line. elapsed_ms is monotonic session-relative time, recorded_at is wall-clock observability, and sequence is contiguous and starts at zero. A replayed capture never establishes live endurance.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "sequence", "event_type", "recorded_at", "elapsed_ms"],
+  "properties": {
+    "schema_version": {"const": "0.2"},
+    "sequence": {"type": "integer", "minimum": 0},
+    "event_type": {
+      "enum": [
+        "session_start", "user_turn", "assistant_delta", "assistant_final",
+        "turn_timeout", "adapter_error", "user_interrupt", "voice_activity",
+        "session_end"
+      ]
+    },
+    "recorded_at": {"type": "string", "format": "date-time"},
+    "elapsed_ms": {"type": "number", "minimum": 0},
+    "turn_id": {"type": ["string", "null"], "minLength": 1},
+    "text": {"type": ["string", "null"]},
+    "probe_type": {"type": ["string", "null"]},
+    "metadata": {"type": "object"}
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"event_type": {"const": "user_turn"}}},
+      "then": {
+        "required": ["turn_id"],
+        "anyOf": [
+          {"required": ["text"], "properties": {"text": {"type": "string"}}},
+          {
+            "required": ["metadata"],
+            "properties": {
+              "metadata": {
+                "required": ["audio_reference"],
+                "properties": {"audio_reference": {"type": "string", "minLength": 1}}
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "if": {"properties": {"event_type": {"const": "assistant_final"}}},
+      "then": {
+        "required": ["turn_id", "text"],
+        "properties": {"text": {"type": "string"}}
+      }
+    }
+  ]
+}

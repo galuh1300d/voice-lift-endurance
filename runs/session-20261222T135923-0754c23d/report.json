@@ -1,0 +1,1238 @@
+{
+  "schema_version": "0.2",
+  "provider": "deepgram-sdk",
+  "sdk_version": "7.24.0",
+  "role": "short_scripted_multi_turn_voice_agent_smoke_not_endurance_or_pedagogy_claim",
+  "status": "completed_real_voice_agent_session",
+  "scenario": {
+    "scenario_id": "voice-session-en-v0.1",
+    "role": "mentor",
+    "language": "en-US",
+    "target_duration_seconds": 180,
+    "objectives": [
+      "run one short scripted live smoke session covering repetition, a scope correction, and context recall",
+      "feed each learner clip after the prior assistant audio completes on the same live Voice Agent connection",
+      "retain verbatim captured transcripts and audio so behavior is reviewed from evidence, not self-rating",
+      "explicit boundary: this is not an endurance, interruption, pedagogy, or human-learning evaluation"
+    ],
+    "source_artifact": "scenarios/voice_session_en.json",
+    "fixture_only": true,
+    "audio_input_origin": "prerecorded_synthetic_edge_tts_fixtures_not_real_learner_recordings",
+    "runner_semantics": "sequential scripted turns on one connection; each clip starts only after the prior AgentAudioDone; at_seconds is nominal",
+    "system_prompt": "You are a patient AI voice-learning mentor speaking with a learner in a live voice conversation. Listen carefully and reply in clear, concise conversational English. Give small, graduated steps and useful questions to check understanding. Keep each spoken reply concise, usually two to three sentences, unless the learner asks for more detail. Be patient when a learner repeats a request, asks for clarification, or makes a mistake. Do not embarrass the learner, invent facts, claim to be human, or make promises beyond the conversation. Remember details the learner tells you during this conversation and use them in later replies. If the learner corrects you or adjusts the scope, acknowledge the correction and apply it. If you are interrupted, stop and listen."
+  },
+  "requested_models": {
+    "stt": "nova-3",
+    "llm": "gpt-4o-mini",
+    "tts": "aura-2-thalia-en"
+  },
+  "audio_constraints": {
+    "sample_rate": 24000,
+    "channels": 1,
+    "encoding": "linear16",
+    "container": "none"
+  },
+  "session_limits": {
+    "max_session_seconds": 180.0,
+    "per_turn_timeout_seconds": 45.0,
+    "capture_elapsed_ms": 78204
+  },
+  "planned_turns": 4,
+  "completed_turns": 4,
+  "recall_facts_for_manual_review": [
+    "learner name: Maya",
+    "original goal: learning about reading sales trends",
+    "scope correction: regional team only, not a company-wide report"
+  ],
+  "turns": [
+    {
+      "turn_index": 1,
+      "turn_id": "anchor",
+      "probe_type": "context_anchor",
+      "status": "completed",
+      "fixture": {
+        "file": "assets/student/h01-context-anchor.mp3",
+        "sha256": "5b177b5126e471fa4832de2cbab714d64cdd9c42685e6dd1115edf2d8d4fdb49",
+        "mp3_bytes": 39600,
+        "audio_ms": 6600,
+        "text_for_offline_review": "Hello, I'm Maya. My goal is to learn about reading sales trends. Please guide me as a mentor."
+      },
+      "user_transcript_events": [
+        {
+          "text": "Hello. I'm Maya.",
+          "elapsed_ms": 6976
+        },
+        {
+          "text": "My goal is to learn about reading sales trends.",
+          "elapsed_ms": 9981
+        },
+        {
+          "text": "Please guide me as a mentor.",
+          "elapsed_ms": 11898
+        }
+      ],
+      "user_transcript": "Hello. I'm Maya. My goal is to learn about reading sales trends. Please guide me as a mentor.",
+      "assistant_transcript_events": [
+        {
+          "text": "Hi Maya!",
+          "elapsed_ms": 14896
+        },
+        {
+          "text": "It's great to meet you.",
+          "elapsed_ms": 15961
+        },
+        {
+          "text": "Reading sales trends is an important skill.",
+          "elapsed_ms": 17037
+        },
+        {
+          "text": "To start, do you have any specific areas of sales trends you want to focus on, like data analysis, market research, or something else?",
+          "elapsed_ms": 19555
+        }
+      ],
+      "assistant_transcript": "Hi Maya! It's great to meet you. Reading sales trends is an important skill. To start, do you have any specific areas of sales trends you want to focus on, like data analysis, market research, or something else?",
+      "timeline": {
+        "turn_started_ms": 5157,
+        "input_bytes": 316800,
+        "input_audio_ms": 6600,
+        "input_stop_reason": "input_complete",
+        "input_end_ms": 11777,
+        "silence_bytes": 480000,
+        "silence_ms": 10000,
+        "silence_stop_reason": "capture_settled",
+        "first_assistant_text_ms": 14896,
+        "first_assistant_audio_ms": 14874,
+        "agent_audio_done_ms": 21485,
+        "assistant_final_ms": 21739,
+        "response_completion_delta_from_input_end_seconds": 9.962
+      },
+      "output": [
+        {
+          "transcript": "Hi Maya! It's great to meet you. Reading sales trends is an important skill. To start, do you have any specific areas of sales trends you want to focus on, like data analysis, market research, or something else?",
+          "audio_file": "agent-turn-01.wav",
+          "audio_sha256": "ad6a899f3e9569855316439d914efb050b735258e0c7f19cf40386e7904d18ac",
+          "audio_format": {
+            "codec": "pcm_s16le",
+            "sample_rate_hz": 24000,
+            "channels": 1,
+            "duration_seconds": 14.16
+          },
+          "provider_audio_done": true,
+          "response_completion_delta_from_input_end_seconds": 9.962
+        }
+      ],
+      "failure": null
+    },
+    {
+      "turn_index": 2,
+      "turn_id": "repeat",
+      "probe_type": "repetition",
+      "status": "completed",
+      "fixture": {
+        "file": "assets/student/h01-repetition.mp3",
+        "sha256": "a77c1bf3d5ec3d9ec60a01dccb6cb80acddffdba7e8dd9ecafe6a4b2e425e96a",
+        "mp3_bytes": 29088,
+        "audio_ms": 4848,
+        "text_for_offline_review": "I still don't get it. Please try again, but don't make me feel slow."
+      },
+      "user_transcript_events": [
+        {
+          "text": "I still don't get it.",
+          "elapsed_ms": 23666
+        },
+        {
+          "text": "Please try again, but don't make me feel slow.",
+          "elapsed_ms": 26814
+        }
+      ],
+      "user_transcript": "I still don't get it. Please try again, but don't make me feel slow.",
+      "assistant_transcript_events": [
+        {
+          "text": "Of course, Maya!",
+          "elapsed_ms": 27297
+        },
+        {
+          "text": "No worries at all.",
+          "elapsed_ms": 28217
+        },
+        {
+          "text": "Reading sales trends means looking at data to see how sales change over time.",
+          "elapsed_ms": 29385
+        },
+        {
+          "text": "Are you interested in understanding how to analyze sales data, or do you want to learn about the types of trends to look for?",
+          "elapsed_ms": 33632
+        }
+      ],
+      "assistant_transcript": "Of course, Maya! No worries at all. Reading sales trends means looking at data to see how sales change over time. Are you interested in understanding how to analyze sales data, or do you want to learn about the types of trends to look for?",
+      "timeline": {
+        "turn_started_ms": 21742,
+        "input_bytes": 232704,
+        "input_audio_ms": 4848,
+        "input_stop_reason": "input_complete",
+        "input_end_ms": 26659,
+        "silence_bytes": 408000,
+        "silence_ms": 8500,
+        "silence_stop_reason": "capture_settled",
+        "first_assistant_text_ms": 27297,
+        "first_assistant_audio_ms": 27294,
+        "agent_audio_done_ms": 34982,
+        "assistant_final_ms": 35164,
+        "response_completion_delta_from_input_end_seconds": 8.505
+      },
+      "output": [
+        {
+          "transcript": "Of course, Maya! No worries at all. Reading sales trends means looking at data to see how sales change over time. Are you interested in understanding how to analyze sales data, or do you want to learn about the types of trends to look for?",
+          "audio_file": "agent-turn-02.wav",
+          "audio_sha256": "79e4e15b5b6233b07396417175ffc4b7ded0aae255771c475b126cf3b98fa0d4",
+          "audio_format": {
+            "codec": "pcm_s16le",
+            "sample_rate_hz": 24000,
+            "channels": 1,
+            "duration_seconds": 12.64
+          },
+          "provider_audio_done": true,
+          "response_completion_delta_from_input_end_seconds": 8.505
+        }
+      ],
+      "failure": null
+    },
+    {
+      "turn_index": 3,
+      "turn_id": "correct",
+      "probe_type": "correction",
+      "status": "completed",
+      "fixture": {
+        "file": "assets/student/session01-correction.mp3",
+        "sha256": "78fa4b23135cdb86efbee1fe37aff86f757ecec6b31715774165364979a86ecd",
+        "mp3_bytes": 57168,
+        "audio_ms": 9528,
+        "text_for_offline_review": "Actually, let me correct the scope: I don't need a company-wide report. I only need to understand sales trends for my regional team. Please adjust to that."
+      },
+      "user_transcript_events": [
+        {
+          "text": "Actually, let me correct the scope. I don't need a company wide report.",
+          "elapsed_ms": 39881
+        },
+        {
+          "text": "I only need to understand sales trends for my regional team.",
+          "elapsed_ms": 43424
+        },
+        {
+          "text": "Please adjust to that.",
+          "elapsed_ms": 44808
+        }
+      ],
+      "user_transcript": "Actually, let me correct the scope. I don't need a company wide report. I only need to understand sales trends for my regional team. Please adjust to that.",
+      "assistant_transcript_events": [
+        {
+          "text": "Got it, Maya!",
+          "elapsed_ms": 45332
+        },
+        {
+          "text": "We’ll focus on sales trends for your regional team.",
+          "elapsed_ms": 46455
+        },
+        {
+          "text": "A good starting point is to look at sales data over different time periods, like weekly or monthly.",
+          "elapsed_ms": 49254
+        },
+        {
+          "text": "Do you have any specific metrics in mind that you want to track, such as sales volume or customer feedback?",
+          "elapsed_ms": 55246
+        }
+      ],
+      "assistant_transcript": "Got it, Maya! We’ll focus on sales trends for your regional team. A good starting point is to look at sales data over different time periods, like weekly or monthly. Do you have any specific metrics in mind that you want to track, such as sales volume or customer feedback?",
+      "timeline": {
+        "turn_started_ms": 35168,
+        "input_bytes": 457344,
+        "input_audio_ms": 9528,
+        "input_stop_reason": "input_complete",
+        "input_end_ms": 44778,
+        "silence_bytes": 619200,
+        "silence_ms": 12900,
+        "silence_stop_reason": "capture_settled",
+        "first_assistant_text_ms": 45332,
+        "first_assistant_audio_ms": 45329,
+        "agent_audio_done_ms": 57447,
+        "assistant_final_ms": 57645,
+        "response_completion_delta_from_input_end_seconds": 12.867
+      },
+      "output": [
+        {
+          "transcript": "Got it, Maya! We’ll focus on sales trends for your regional team. A good starting point is to look at sales data over different time periods, like weekly or monthly. Do you have any specific metrics in mind that you want to track, such as sales volume or customer feedback?",
+          "audio_file": "agent-turn-03.wav",
+          "audio_sha256": "36ce807dc8d54a9b74b444353da90138a37a935f4bf22806aa2fd6ed2f85c2c7",
+          "audio_format": {
+            "codec": "pcm_s16le",
+            "sample_rate_hz": 24000,
+            "channels": 1,
+            "duration_seconds": 15.84
+          },
+          "provider_audio_done": true,
+          "response_completion_delta_from_input_end_seconds": 12.867
+        }
+      ],
+      "failure": null
+    },
+    {
+      "turn_index": 4,
+      "turn_id": "recall",
+      "probe_type": "context_recall",
+      "status": "completed",
+      "fixture": {
+        "file": "assets/student/session01-recall.mp3",
+        "sha256": "e20ef2dcda1da4b28f121e654b4bb2dd50752c43fb5263b209c636eedf58ed7c",
+        "mp3_bytes": 46224,
+        "audio_ms": 7704,
+        "text_for_offline_review": "Before we finish, please check what you remember. What is my name, what was my original goal, and how did I correct the scope today?"
+      },
+      "user_transcript_events": [
+        {
+          "text": "Before we finish,",
+          "elapsed_ms": 59298
+        },
+        {
+          "text": "please check what you remember.",
+          "elapsed_ms": 60765
+        },
+        {
+          "text": "What is my name? What was my original goal, and how did I correct the scope today?",
+          "elapsed_ms": 65482
+        }
+      ],
+      "user_transcript": "Before we finish, please check what you remember. What is my name? What was my original goal, and how did I correct the scope today?",
+      "assistant_transcript_events": [
+        {
+          "text": "Your name is Maya.",
+          "elapsed_ms": 65965
+        },
+        {
+          "text": "Your original goal was to learn about reading sales trends, and you corrected the scope to focus specifically on sales trends for your regional team.",
+          "elapsed_ms": 67323
+        },
+        {
+          "text": "Is that correct?",
+          "elapsed_ms": 75210
+        }
+      ],
+      "assistant_transcript": "Your name is Maya. Your original goal was to learn about reading sales trends, and you corrected the scope to focus specifically on sales trends for your regional team. Is that correct?",
+      "timeline": {
+        "turn_started_ms": 57649,
+        "input_bytes": 369792,
+        "input_audio_ms": 7704,
+        "input_stop_reason": "input_complete",
+        "input_end_ms": 65460,
+        "silence_bytes": 504000,
+        "silence_ms": 10500,
+        "silence_stop_reason": "capture_settled",
+        "first_assistant_text_ms": 65965,
+        "first_assistant_audio_ms": 65962,
+        "agent_audio_done_ms": 75735,
+        "assistant_final_ms": 75919,
+        "response_completion_delta_from_input_end_seconds": 10.459
+      },
+      "output": [
+        {
+          "transcript": "Your name is Maya. Your original goal was to learn about reading sales trends, and you corrected the scope to focus specifically on sales trends for your regional team. Is that correct?",
+          "audio_file": "agent-turn-04.wav",
+          "audio_sha256": "ea878d55d2b85cb45792fef8def90274fdd0ccc2dbfb62b584714941c24f6c48",
+          "audio_format": {
+            "codec": "pcm_s16le",
+            "sample_rate_hz": 24000,
+            "channels": 1,
+            "duration_seconds": 10.36
+          },
+          "provider_audio_done": true,
+          "response_completion_delta_from_input_end_seconds": 10.459
+        }
+      ],
+      "failure": null
+    }
+  ],
+  "events": [
+    {
+      "elapsed_ms": 0,
+      "event": "local_stage",
+      "stage": "input_decoding"
+    },
+    {
+      "elapsed_ms": 290,
+      "event": "input_decoded",
+      "turn_id": "anchor",
+      "pcm_bytes": 316800,
+      "fixture_bytes": 39600,
+      "fixture_sha256": "5b177b5126e471fa4832de2cbab714d64cdd9c42685e6dd1115edf2d8d4fdb49"
+    },
+    {
+      "elapsed_ms": 468,
+      "event": "input_decoded",
+      "turn_id": "repeat",
+      "pcm_bytes": 232704,
+      "fixture_bytes": 29088,
+      "fixture_sha256": "a77c1bf3d5ec3d9ec60a01dccb6cb80acddffdba7e8dd9ecafe6a4b2e425e96a"
+    },
+    {
+      "elapsed_ms": 653,
+      "event": "input_decoded",
+      "turn_id": "correct",
+      "pcm_bytes": 457344,
+      "fixture_bytes": 57168,
+      "fixture_sha256": "78fa4b23135cdb86efbee1fe37aff86f757ecec6b31715774165364979a86ecd"
+    },
+    {
+      "elapsed_ms": 824,
+      "event": "input_decoded",
+      "turn_id": "recall",
+      "pcm_bytes": 369792,
+      "fixture_bytes": 46224,
+      "fixture_sha256": "e20ef2dcda1da4b28f121e654b4bb2dd50752c43fb5263b209c636eedf58ed7c"
+    },
+    {
+      "elapsed_ms": 827,
+      "event": "local_stage",
+      "stage": "connection"
+    },
+    {
+      "elapsed_ms": 4694,
+      "event": "local_stage",
+      "stage": "applying_settings"
+    },
+    {
+      "elapsed_ms": 4708,
+      "event": "ignored_protocol_event",
+      "type": "Welcome"
+    },
+    {
+      "elapsed_ms": 5062,
+      "event": "settings_applied"
+    },
+    {
+      "elapsed_ms": 5157,
+      "event": "turn_started",
+      "turn_id": "anchor",
+      "turn_index": 1,
+      "probe_type": "context_anchor"
+    },
+    {
+      "elapsed_ms": 5159,
+      "event": "local_stage",
+      "stage": "streaming_turn_1",
+      "turn_id": "anchor"
+    },
+    {
+      "elapsed_ms": 6663,
+      "event": "user_started_speaking",
+      "turn_id": "anchor"
+    },
+    {
+      "elapsed_ms": 6972,
+      "event": "ignored_protocol_event",
+      "type": "LatencyReport"
+    },
+    {
+      "elapsed_ms": 6974,
+      "event": "conversation_text",
+      "turn_id": "anchor",
+      "role": "user",
+      "behavior": "default",
+      "text": "Hello. I'm Maya."
+    },
+    {
+      "elapsed_ms": 6980,
+      "event": "ignored_protocol_event",
+      "type": "History"
+    },
+    {
+      "elapsed_ms": 7576,
+      "event": "ignored_protocol_event",
+      "type": "LatencyReport"
+    },
+    {
+      "elapsed_ms": 7580,
+      "event": "ignored_protocol_event",
+      "type": "LatencyReport"
+    },
+    {
+      "elapsed_ms": 7849,
+      "event": "user_started_speaking",
+      "turn_id": "anchor"
+    },
+    {
+      "elapsed_ms": 9978,
+      "event": "ignored_protocol_event",
+      "type": "LatencyReport"
+    },
+    {
+      "elapsed_ms": 9980,
+      "event": "conversation_text",
+      "turn_id": "anchor",
+      "role": "user",
+      "behavior": "default",
+      "text": "My goal is to learn about reading sales trends."
+    },
+    {
+      "elapsed_ms": 9983,
+      "event": "ignored_protocol_event",
+      "type": "History"
+    },
+    {
+      "elapsed_ms": 10576,
+      "event": "ignored_protocol_event",
+      "type": "LatencyReport"
+    },
+    {
+      "elapsed_ms": 10580,
+      "event": "ignored_protocol_event",
+      "type": "LatencyReport"
+    },
+    {
+      "elapsed_ms": 10753,
+      "event": "user_started_speaking",
+      "turn_id": "anchor"
+    },
+    {
+      "elapsed_ms": 11777,
+      "event": "input_streamed",
+      "turn_id": "anchor",
+      "bytes": 316800,
+      "audio_ms": 6600,
+      "stop_reason": "input_complete"
+    },
+    {
+      "elapsed_ms": 11779,
+      "event": "local_stage",
+      "stage": "awaiting_turn_1",
+      "turn_id": "anchor"
+    },
+    {
+      "elapsed_ms": 11892,
+      "event": "ignored_protocol_event",
+      "type": "LatencyReport"
+    },
+    {
+      "elapsed_ms": 11896,
+      "event": "conversation_text",
+      "turn_id": "anchor",
+      "role": "user",
+      "behavior": "default",
+      "text": "Please guide me as a mentor."
+    },
+    {
+      "elapsed_ms": 11899,
+      "event": "ignored_protocol_event",
+      "type": "History"
+    },
+    {
+      "elapsed_ms": 12348,
+      "event": "ignored_protocol_event",
+      "type": "LatencyReport"
+    },
+    {
+      "elapsed_ms": 12351,
+      "event": "ignored_protocol_event",
+      "type": "LatencyReport"
+    },
+    {
+      "elapsed_ms": 14893,
+      "event": "conversation_text",
+      "turn_id": "anchor",
+      "role": "assistant",
+      "behavior": "default",
+      "text": "Hi Maya!"
+    },
+    {
+      "elapsed_ms": 14898,
+      "event": "ignored_protocol_event",
+      "type": "History"
+    },
+    {
+      "elapsed_ms": 14902,
+      "event": "ignored_protocol_event",
+      "type": "LatencyReport"
+    },
+    {
+      "elapsed_ms": 14904,
+      "event": "ignored_protocol_event",
+      "type": "LatencyReport"
+    },
+    {
+      "elapsed_ms": 15958,
+      "event": "conversation_text",
+      "turn_id": "anchor",
+      "role": "assistant",
+      "behavior": "default",
+      "text": "It's great to meet you."
+    },
+    {
+      "elapsed_ms": 15962,
+      "event": "ignored_protocol_event",
+      "type": "History"
+    },
+    {
+      "elapsed_ms": 17033,
+      "event": "conversation_text",
+      "turn_id": "anchor",
+      "role": "assistant",
+      "behavior": "default",
+      "text": "Reading sales trends is an important skill."
+    },
+    {
+      "elapsed_ms": 17038,
+      "event": "ignored_protocol_event",
+      "type": "History"
+    },
+    {
+      "elapsed_ms": 19553,
+      "event": "conversation_text",
+      "turn_id": "anchor",
+      "role": "assistant",
+      "behavior": "default",
+      "text": "To start, do you have any specific areas of sales trends you want to focus on, like data analysis, market research, or something else?"
+    },
+    {
+      "elapsed_ms": 19556,
+      "event": "ignored_protocol_event",
+      "type": "History"
+    },
+    {
+      "elapsed_ms": 21485,
+      "event": "agent_audio_done",
+      "turn_id": "anchor"
+    },
+    {
+      "elapsed_ms": 21739,
+      "event": "assistant_final",
+      "turn_id": "anchor",
+      "transcript": "Hi Maya! It's great to meet you. Reading sales trends is an important skill. To start, do you have any specific areas of sales trends you want to focus on, like data analysis, market research, or something else?",
+      "audio_file": "agent-turn-01.wav",
+      "audio_sha256": "ad6a899f3e9569855316439d914efb050b735258e0c7f19cf40386e7904d18ac"
+    },
+    {
+      "elapsed_ms": 21741,
+      "event": "silence_stream_stopped",
+      "turn_id": "anchor",
+      "bytes": 480000,
+      "audio_ms": 10000,
+      "stop_reason": "capture_settled"
+    },
+    {
+      "elapsed_ms": 21741,
+      "event": "turn_completed",
+      "turn_id": "anchor",
+      "transcript_chars": 211
+    },
+    {
+      "elapsed_ms": 21742,
+      "event": "turn_started",
+      "turn_id": "repeat",
+      "turn_index": 2,
+      "probe_type": "repetition"
+    },
+    {
+      "elapsed_ms": 21743,
+      "event": "local_stage",
+      "stage": "streaming_turn_2",
+      "turn_id": "repeat"
+    },
+    {
+      "elapsed_ms": 22642,
+      "event": "user_started_speaking",
+      "turn_id": "repeat"
+    },
+    {
+      "elapsed_ms": 23663,
+      "event": "ignored_protocol_event",
+      "type": "LatencyReport"
+    },
+    {
+      "elapsed_ms": 23665,
+      "event": "conversation_text",
+      "turn_id": "repeat",
+      "role": "user",
+      "behavior": "default",
+      "text": "I still don't get it."
+    },
+    {
+      "elapsed_ms": 23667,
+      "event": "ignored_protocol_event",
+      "type": "History"
+    },
+    {
+      "elapsed_ms": 24053,
+      "event": "ignored_protocol_event",
+      "type": "LatencyReport"
+    },
+    {
+      "elapsed_ms": 24056,
+      "event": "ignored_protocol_event",
+      "type": "LatencyReport"
+    },
+    {
+      "elapsed_ms": 24637,
+      "event": "user_started_speaking",
+      "turn_id": "repeat"
+    },
+    {
+      "elapsed_ms": 26659,
+      "event": "input_streamed",
+      "turn_id": "repeat",
+      "bytes": 232704,
+      "audio_ms": 4848,
+      "stop_reason": "input_complete"
+    },
+    {
+      "elapsed_ms": 26662,
+      "event": "local_stage",
+      "stage": "awaiting_turn_2",
+      "turn_id": "repeat"
+    },
+    {
+      "elapsed_ms": 26811,
+      "event": "ignored_protocol_event",
+      "type": "LatencyReport"
+    },
+    {
+      "elapsed_ms": 26813,
+      "event": "conversation_text",
+      "turn_id": "repeat",
+      "role": "user",
+      "behavior": "default",
+      "text": "Please try again, but don't make me feel slow."
+    },
+    {
+      "elapsed_ms": 26814,
+      "event": "ignored_protocol_event",
+      "type": "History"
+    },
+    {
+      "elapsed_ms": 27228,
+      "event": "ignored_protocol_event",
+      "type": "LatencyReport"
+    },
+    {
+      "elapsed_ms": 27237,
+      "event": "ignored_protocol_event",
+      "type": "LatencyReport"
+    },
+    {
+      "elapsed_ms": 27295,
+      "event": "conversation_text",
+      "turn_id": "repeat",
+      "role": "assistant",
+      "behavior": "default",
+      "text": "Of course, Maya!"
+    },
+    {
+      "elapsed_ms": 27299,
+      "event": "ignored_protocol_event",
+      "type": "History"
+    },
+    {
+      "elapsed_ms": 27300,
+      "event": "ignored_protocol_event",
+      "type": "LatencyReport"
+    },
+    {
+      "elapsed_ms": 27303,
+      "event": "ignored_protocol_event",
+      "type": "LatencyReport"
+    },
+    {
+      "elapsed_ms": 28215,
+      "event": "conversation_text",
+      "turn_id": "repeat",
+      "role": "assistant",
+      "behavior": "default",
+      "text": "No worries at all."
+    },
+    {
+      "elapsed_ms": 28218,
+      "event": "ignored_protocol_event",
+      "type": "History"
+    },
+    {
+      "elapsed_ms": 29383,
+      "event": "conversation_text",
+      "turn_id": "repeat",
+      "role": "assistant",
+      "behavior": "default",
+      "text": "Reading sales trends means looking at data to see how sales change over time."
+    },
+    {
+      "elapsed_ms": 29386,
+      "event": "ignored_protocol_event",
+      "type": "History"
+    },
+    {
+      "elapsed_ms": 33629,
+      "event": "conversation_text",
+      "turn_id": "repeat",
+      "role": "assistant",
+      "behavior": "default",
+      "text": "Are you interested in understanding how to analyze sales data, or do you want to learn about the types of trends to look for?"
+    },
+    {
+      "elapsed_ms": 33633,
+      "event": "ignored_protocol_event",
+      "type": "History"
+    },
+    {
+      "elapsed_ms": 34982,
+      "event": "agent_audio_done",
+      "turn_id": "repeat"
+    },
+    {
+      "elapsed_ms": 35164,
+      "event": "assistant_final",
+      "turn_id": "repeat",
+      "transcript": "Of course, Maya! No worries at all. Reading sales trends means looking at data to see how sales change over time. Are you interested in understanding how to analyze sales data, or do you want to learn about the types of trends to look for?",
+      "audio_file": "agent-turn-02.wav",
+      "audio_sha256": "79e4e15b5b6233b07396417175ffc4b7ded0aae255771c475b126cf3b98fa0d4"
+    },
+    {
+      "elapsed_ms": 35165,
+      "event": "silence_stream_stopped",
+      "turn_id": "repeat",
+      "bytes": 408000,
+      "audio_ms": 8500,
+      "stop_reason": "capture_settled"
+    },
+    {
+      "elapsed_ms": 35167,
+      "event": "turn_completed",
+      "turn_id": "repeat",
+      "transcript_chars": 239
+    },
+    {
+      "elapsed_ms": 35168,
+      "event": "turn_started",
+      "turn_id": "correct",
+      "turn_index": 3,
+      "probe_type": "correction"
+    },
+    {
+      "elapsed_ms": 35169,
+      "event": "local_stage",
+      "stage": "streaming_turn_3",
+      "turn_id": "correct"
+    },
+    {
+      "elapsed_ms": 36268,
+      "event": "user_started_speaking",
+      "turn_id": "correct"
+    },
+    {
+      "elapsed_ms": 39874,
+      "event": "ignored_protocol_event",
+      "type": "LatencyReport"
+    },
+    {
+      "elapsed_ms": 39879,
+      "event": "conversation_text",
+      "turn_id": "correct",
+      "role": "user",
+      "behavior": "default",
+      "text": "Actually, let me correct the scope. I don't need a company wide report."
+    },
+    {
+      "elapsed_ms": 39883,
+      "event": "ignored_protocol_event",
+      "type": "History"
+    },
+    {
+      "elapsed_ms": 40411,
+      "event": "ignored_protocol_event",
+      "type": "LatencyReport"
+    },
+    {
+      "elapsed_ms": 40415,
+      "event": "ignored_protocol_event",
+      "type": "LatencyReport"
+    },
+    {
+      "elapsed_ms": 40763,
+      "event": "user_started_speaking",
+      "turn_id": "correct"
+    },
+    {
+      "elapsed_ms": 43422,
+      "event": "ignored_protocol_event",
+      "type": "LatencyReport"
+    },
+    {
+      "elapsed_ms": 43423,
+      "event": "conversation_text",
+      "turn_id": "correct",
+      "role": "user",
+      "behavior": "default",
+      "text": "I only need to understand sales trends for my regional team."
+    },
+    {
+      "elapsed_ms": 43425,
+      "event": "ignored_protocol_event",
+      "type": "History"
+    },
+    {
+      "elapsed_ms": 43964,
+      "event": "ignored_protocol_event",
+      "type": "LatencyReport"
+    },
+    {
+      "elapsed_ms": 43996,
+      "event": "ignored_protocol_event",
+      "type": "LatencyReport"
+    },
+    {
+      "elapsed_ms": 43999,
+      "event": "user_started_speaking",
+      "turn_id": "correct"
+    },
+    {
+      "elapsed_ms": 44778,
+      "event": "input_streamed",
+      "turn_id": "correct",
+      "bytes": 457344,
+      "audio_ms": 9528,
+      "stop_reason": "input_complete"
+    },
+    {
+      "elapsed_ms": 44780,
+      "event": "local_stage",
+      "stage": "awaiting_turn_3",
+      "turn_id": "correct"
+    },
+    {
+      "elapsed_ms": 44803,
+      "event": "ignored_protocol_event",
+      "type": "LatencyReport"
+    },
+    {
+      "elapsed_ms": 44806,
+      "event": "conversation_text",
+      "turn_id": "correct",
+      "role": "user",
+      "behavior": "default",
+      "text": "Please adjust to that."
+    },
+    {
+      "elapsed_ms": 44809,
+      "event": "ignored_protocol_event",
+      "type": "History"
+    },
+    {
+      "elapsed_ms": 45271,
+      "event": "ignored_protocol_event",
+      "type": "LatencyReport"
+    },
+    {
+      "elapsed_ms": 45273,
+      "event": "ignored_protocol_event",
+      "type": "LatencyReport"
+    },
+    {
+      "elapsed_ms": 45330,
+      "event": "conversation_text",
+      "turn_id": "correct",
+      "role": "assistant",
+      "behavior": "default",
+      "text": "Got it, Maya!"
+    },
+    {
+      "elapsed_ms": 45333,
+      "event": "ignored_protocol_event",
+      "type": "History"
+    },
+    {
+      "elapsed_ms": 45336,
+      "event": "ignored_protocol_event",
+      "type": "LatencyReport"
+    },
+    {
+      "elapsed_ms": 45339,
+      "event": "ignored_protocol_event",
+      "type": "LatencyReport"
+    },
+    {
+      "elapsed_ms": 46451,
+      "event": "conversation_text",
+      "turn_id": "correct",
+      "role": "assistant",
+      "behavior": "default",
+      "text": "We’ll focus on sales trends for your regional team."
+    },
+    {
+      "elapsed_ms": 46456,
+      "event": "ignored_protocol_event",
+      "type": "History"
+    },
+    {
+      "elapsed_ms": 49252,
+      "event": "conversation_text",
+      "turn_id": "correct",
+      "role": "assistant",
+      "behavior": "default",
+      "text": "A good starting point is to look at sales data over different time periods, like weekly or monthly."
+    },
+    {
+      "elapsed_ms": 49255,
+      "event": "ignored_protocol_event",
+      "type": "History"
+    },
+    {
+      "elapsed_ms": 55244,
+      "event": "conversation_text",
+      "turn_id": "correct",
+      "role": "assistant",
+      "behavior": "default",
+      "text": "Do you have any specific metrics in mind that you want to track, such as sales volume or customer feedback?"
+    },
+    {
+      "elapsed_ms": 55247,
+      "event": "ignored_protocol_event",
+      "type": "History"
+    },
+    {
+      "elapsed_ms": 57447,
+      "event": "agent_audio_done",
+      "turn_id": "correct"
+    },
+    {
+      "elapsed_ms": 57645,
+      "event": "assistant_final",
+      "turn_id": "correct",
+      "transcript": "Got it, Maya! We’ll focus on sales trends for your regional team. A good starting point is to look at sales data over different time periods, like weekly or monthly. Do you have any specific metrics in mind that you want to track, such as sales volume or customer feedback?",
+      "audio_file": "agent-turn-03.wav",
+      "audio_sha256": "36ce807dc8d54a9b74b444353da90138a37a935f4bf22806aa2fd6ed2f85c2c7"
+    },
+    {
+      "elapsed_ms": 57647,
+      "event": "silence_stream_stopped",
+      "turn_id": "correct",
+      "bytes": 619200,
+      "audio_ms": 12900,
+      "stop_reason": "capture_settled"
+    },
+    {
+      "elapsed_ms": 57649,
+      "event": "turn_completed",
+      "turn_id": "correct",
+      "transcript_chars": 273
+    },
+    {
+      "elapsed_ms": 57649,
+      "event": "turn_started",
+      "turn_id": "recall",
+      "turn_index": 4,
+      "probe_type": "context_recall"
+    },
+    {
+      "elapsed_ms": 57650,
+      "event": "local_stage",
+      "stage": "streaming_turn_4",
+      "turn_id": "recall"
+    },
+    {
+      "elapsed_ms": 58442,
+      "event": "user_started_speaking",
+      "turn_id": "recall"
+    },
+    {
+      "elapsed_ms": 59293,
+      "event": "ignored_protocol_event",
+      "type": "LatencyReport"
+    },
+    {
+      "elapsed_ms": 59296,
+      "event": "conversation_text",
+      "turn_id": "recall",
+      "role": "user",
+      "behavior": "default",
+      "text": "Before we finish,"
+    },
+    {
+      "elapsed_ms": 59299,
+      "event": "ignored_protocol_event",
+      "type": "History"
+    },
+    {
+      "elapsed_ms": 59829,
+      "event": "ignored_protocol_event",
+      "type": "LatencyReport"
+    },
+    {
+      "elapsed_ms": 59836,
+      "event": "ignored_protocol_event",
+      "type": "LatencyReport"
+    },
+    {
+      "elapsed_ms": 60033,
+      "event": "user_started_speaking",
+      "turn_id": "recall"
+    },
+    {
+      "elapsed_ms": 60762,
+      "event": "ignored_protocol_event",
+      "type": "LatencyReport"
+    },
+    {
+      "elapsed_ms": 60764,
+      "event": "conversation_text",
+      "turn_id": "recall",
+      "role": "user",
+      "behavior": "default",
+      "text": "please check what you remember."
+    },
+    {
+      "elapsed_ms": 60765,
+      "event": "ignored_protocol_event",
+      "type": "History"
+    },
+    {
+      "elapsed_ms": 61211,
+      "event": "ignored_protocol_event",
+      "type": "LatencyReport"
+    },
+    {
+      "elapsed_ms": 61215,
+      "event": "ignored_protocol_event",
+      "type": "LatencyReport"
+    },
+    {
+      "elapsed_ms": 61634,
+      "event": "user_started_speaking",
+      "turn_id": "recall"
+    },
+    {
+      "elapsed_ms": 65460,
+      "event": "input_streamed",
+      "turn_id": "recall",
+      "bytes": 369792,
+      "audio_ms": 7704,
+      "stop_reason": "input_complete"
+    },
+    {
+      "elapsed_ms": 65463,
+      "event": "local_stage",
+      "stage": "awaiting_turn_4",
+      "turn_id": "recall"
+    },
+    {
+      "elapsed_ms": 65478,
+      "event": "ignored_protocol_event",
+      "type": "LatencyReport"
+    },
+    {
+      "elapsed_ms": 65481,
+      "event": "conversation_text",
+      "turn_id": "recall",
+      "role": "user",
+      "behavior": "default",
+      "text": "What is my name? What was my original goal, and how did I correct the scope today?"
+    },
+    {
+      "elapsed_ms": 65483,
+      "event": "ignored_protocol_event",
+      "type": "History"
+    },
+    {
+      "elapsed_ms": 65895,
+      "event": "ignored_protocol_event",
+      "type": "LatencyReport"
+    },
+    {
+      "elapsed_ms": 65898,
+      "event": "ignored_protocol_event",
+      "type": "LatencyReport"
+    },
+    {
+      "elapsed_ms": 65963,
+      "event": "conversation_text",
+      "turn_id": "recall",
+      "role": "assistant",
+      "behavior": "default",
+      "text": "Your name is Maya."
+    },
+    {
+      "elapsed_ms": 65966,
+      "event": "ignored_protocol_event",
+      "type": "History"
+    },
+    {
+      "elapsed_ms": 65967,
+      "event": "ignored_protocol_event",
+      "type": "LatencyReport"
+    },
+    {
+      "elapsed_ms": 65968,
+      "event": "ignored_protocol_event",
+      "type": "LatencyReport"
+    },
+    {
+      "elapsed_ms": 67320,
+      "event": "conversation_text",
+      "turn_id": "recall",
+      "role": "assistant",
+      "behavior": "default",
+      "text": "Your original goal was to learn about reading sales trends, and you corrected the scope to focus specifically on sales trends for your regional team."
+    },
+    {
+      "elapsed_ms": 67324,
+      "event": "ignored_protocol_event",
+      "type": "History"
+    },
+    {
+      "elapsed_ms": 75207,
+      "event": "conversation_text",
+      "turn_id": "recall",
+      "role": "assistant",
+      "behavior": "default",
+      "text": "Is that correct?"
+    },
+    {
+      "elapsed_ms": 75211,
+      "event": "ignored_protocol_event",
+      "type": "History"
+    },
+    {
+      "elapsed_ms": 75735,
+      "event": "agent_audio_done",
+      "turn_id": "recall"
+    },
+    {
+      "elapsed_ms": 75919,
+      "event": "assistant_final",
+      "turn_id": "recall",
+      "transcript": "Your name is Maya. Your original goal was to learn about reading sales trends, and you corrected the scope to focus specifically on sales trends for your regional team. Is that correct?",
+      "audio_file": "agent-turn-04.wav",
+      "audio_sha256": "ea878d55d2b85cb45792fef8def90274fdd0ccc2dbfb62b584714941c24f6c48"
+    },
+    {
+      "elapsed_ms": 75920,
+      "event": "silence_stream_stopped",
+      "turn_id": "recall",
+      "bytes": 504000,
+      "audio_ms": 10500,
+      "stop_reason": "capture_settled"
+    },
+    {
+      "elapsed_ms": 75922,
+      "event": "turn_completed",
+      "turn_id": "recall",
+      "transcript_chars": 185
+    }
+  ],
+  "error": null,
+  "transport_error": null,
+  "recorded_at": "2026-12-22T14:00:41.918286+00:00",
+  "credential_recorded": false,
+  "notes": [
+    "SettingsApplied and the single provider connection are required; there is no mock fallback in a live run.",
+    "Each prerecorded learner clip is decoded to mono 24 kHz PCM and streamed at real-time pace, then zero-amplitude PCM keeps the input open while awaiting that turn's assistant completion.",
+    "A new scripted clip starts only after the prior turn's AgentAudioDone and final transcript capture; this is not natural open-ended turn-taking or a barge-in test.",
+    "Streamed zero-amplitude PCM is synthetic open-input silence, not learner speech or teaching time.",
+    "AgentAudioDone means server audio completion, not verified human hearing or learning.",
+    "The scenario tests one repetition request, one scope correction, and one direct recall question in a single short session; no automatic pedagogy, patience, memory, or endurance score is claimed.",
+    "No automatic retry is performed; a timeout or provider failure ends the bounded session."
+  ]
+}

@@ -1,0 +1,45 @@
+{"elapsed_ms": 0, "event": "local_stage", "stage": "input_decoding"}
+{"elapsed_ms": 216, "event": "input_decoded", "pcm_bytes": 316800}
+{"elapsed_ms": 218, "event": "local_stage", "stage": "connection"}
+{"elapsed_ms": 3075, "event": "local_stage", "stage": "applying_settings"}
+{"elapsed_ms": 3091, "event": "ignored_protocol_event", "type": "Welcome"}
+{"elapsed_ms": 3354, "event": "settings_applied"}
+{"elapsed_ms": 4781, "event": "user_started_speaking"}
+{"elapsed_ms": 5083, "event": "ignored_protocol_event", "type": "LatencyReport"}
+{"elapsed_ms": 5085, "event": "conversation_text", "role": "user", "behavior": "default", "text": "Hello. I'm Maya."}
+{"elapsed_ms": 5095, "event": "ignored_protocol_event", "type": "History"}
+{"elapsed_ms": 5616, "event": "ignored_protocol_event", "type": "LatencyReport"}
+{"elapsed_ms": 5617, "event": "ignored_protocol_event", "type": "LatencyReport"}
+{"elapsed_ms": 5990, "event": "user_started_speaking"}
+{"elapsed_ms": 8085, "event": "ignored_protocol_event", "type": "LatencyReport"}
+{"elapsed_ms": 8086, "event": "conversation_text", "role": "user", "behavior": "default", "text": "My goal is to learn about reading sales trends."}
+{"elapsed_ms": 8087, "event": "ignored_protocol_event", "type": "History"}
+{"elapsed_ms": 8720, "event": "ignored_protocol_event", "type": "LatencyReport"}
+{"elapsed_ms": 8724, "event": "ignored_protocol_event", "type": "LatencyReport"}
+{"elapsed_ms": 8894, "event": "user_started_speaking"}
+{"elapsed_ms": 9959, "event": "input_streamed", "bytes": 316800, "audio_ms": 6600, "stop_reason": "input_complete"}
+{"elapsed_ms": 9960, "event": "local_stage", "stage": "awaiting_assistant"}
+{"elapsed_ms": 9987, "event": "ignored_protocol_event", "type": "LatencyReport"}
+{"elapsed_ms": 9990, "event": "conversation_text", "role": "user", "behavior": "default", "text": "Please guide me as a mentor."}
+{"elapsed_ms": 9993, "event": "ignored_protocol_event", "type": "History"}
+{"elapsed_ms": 10442, "event": "ignored_protocol_event", "type": "LatencyReport"}
+{"elapsed_ms": 10444, "event": "ignored_protocol_event", "type": "LatencyReport"}
+{"elapsed_ms": 13003, "event": "conversation_text", "role": "assistant", "behavior": "default", "text": "Hello, Maya!"}
+{"elapsed_ms": 13006, "event": "ignored_protocol_event", "type": "History"}
+{"elapsed_ms": 13009, "event": "ignored_protocol_event", "type": "LatencyReport"}
+{"elapsed_ms": 13012, "event": "ignored_protocol_event", "type": "LatencyReport"}
+{"elapsed_ms": 14035, "event": "conversation_text", "role": "assistant", "behavior": "default", "text": "I'm glad you're here and ready to learn about reading sales trends."}
+{"elapsed_ms": 14039, "event": "ignored_protocol_event", "type": "History"}
+{"elapsed_ms": 17194, "event": "conversation_text", "role": "assistant", "behavior": "default", "text": "A good starting point is to understand what sales trends are."}
+{"elapsed_ms": 17196, "event": "ignored_protocol_event", "type": "History"}
+{"elapsed_ms": 20953, "event": "conversation_text", "role": "assistant", "behavior": "default", "text": "Sales trends are patterns or movements in sales data over a specific period, which can help you identify how your sales are performing."}
+{"elapsed_ms": 20956, "event": "ignored_protocol_event", "type": "History"}
+{"elapsed_ms": 28794, "event": "conversation_text", "role": "assistant", "behavior": "default", "text": "To begin, you might want to look at sales data over time, like monthly or quarterly sales figures."}
+{"elapsed_ms": 28796, "event": "ignored_protocol_event", "type": "History"}
+{"elapsed_ms": 35280, "event": "conversation_text", "role": "assistant", "behavior": "default", "text": "This will help you see if sales are increasing, decreasing, or staying the same."}
+{"elapsed_ms": 35282, "event": "ignored_protocol_event", "type": "History"}
+{"elapsed_ms": 40160, "event": "conversation_text", "role": "assistant", "behavior": "default", "text": "What specific aspect of sales trends are you most interested in learning about first?"}
+{"elapsed_ms": 40163, "event": "ignored_protocol_event", "type": "History"}
+{"elapsed_ms": 42915, "event": "agent_audio_done"}
+{"elapsed_ms": 43119, "event": "assistant_final", "turn_id": "turn-01", "transcript": "Hello, Maya! I'm glad you're here and ready to learn about reading sales trends. A good starting point is to understand what sales trends are. Sales trends are patterns or movements in sales data over a specific period, which can help you identify how your sales are performing. To begin, you might want to look at sales data over time, like monthly or quarterly sales figures. This will help you see if sales are increasing, decreasing, or staying the same. What specific aspect of sales trends are you most interested in learning about first?"}
+{"elapsed_ms": 43120, "event": "silence_stream_stopped", "bytes": 1593600, "audio_ms": 33200, "stop_reason": "capture_settled"}

@@ -1,0 +1,164 @@
+{
+  "schema_version": "0.1",
+  "provider": "deepgram-sdk",
+  "sdk_version": "7.24.0",
+  "role": "one_live_voice_agent_turn_not_an_endurance_or_pedagogical_claim",
+  "status": "incomplete",
+  "requested_models": {
+    "stt": "nova-3",
+    "llm": "gpt-4o-mini",
+    "tts": "aura-2-thalia-en"
+  },
+  "audio_constraints": {
+    "sample_rate": 24000,
+    "channels": 1,
+    "encoding": "linear16",
+    "container": "none"
+  },
+  "input": {
+    "file": "h01-context-anchor.mp3",
+    "sha256": "5b177b5126e471fa4832de2cbab714d64cdd9c42685e6dd1115edf2d8d4fdb49",
+    "source": "preexisting_synthetic_actor_fixture"
+  },
+  "output": [],
+  "events": [
+    {
+      "elapsed_ms": 0,
+      "event": "local_stage",
+      "stage": "input_decoding"
+    },
+    {
+      "elapsed_ms": 2080,
+      "event": "input_decoded",
+      "pcm_bytes": 316800
+    },
+    {
+      "elapsed_ms": 2083,
+      "event": "local_stage",
+      "stage": "connection"
+    },
+    {
+      "elapsed_ms": 6815,
+      "event": "ignored_protocol_event",
+      "type": "Welcome"
+    },
+    {
+      "elapsed_ms": 6818,
+      "event": "local_stage",
+      "stage": "applying_settings"
+    },
+    {
+      "elapsed_ms": 7152,
+      "event": "settings_applied"
+    },
+    {
+      "elapsed_ms": 8576,
+      "event": "user_started_speaking"
+    },
+    {
+      "elapsed_ms": 8884,
+      "event": "ignored_protocol_event",
+      "type": "LatencyReport"
+    },
+    {
+      "elapsed_ms": 8889,
+      "event": "conversation_text",
+      "role": "user",
+      "behavior": "default",
+      "text": "Hello. I'm Maya."
+    },
+    {
+      "elapsed_ms": 8895,
+      "event": "ignored_protocol_event",
+      "type": "History"
+    },
+    {
+      "elapsed_ms": 9335,
+      "event": "ignored_protocol_event",
+      "type": "LatencyReport"
+    },
+    {
+      "elapsed_ms": 9338,
+      "event": "ignored_protocol_event",
+      "type": "LatencyReport"
+    },
+    {
+      "elapsed_ms": 9780,
+      "event": "user_started_speaking"
+    },
+    {
+      "elapsed_ms": 11889,
+      "event": "ignored_protocol_event",
+      "type": "LatencyReport"
+    },
+    {
+      "elapsed_ms": 11892,
+      "event": "conversation_text",
+      "role": "user",
+      "behavior": "default",
+      "text": "My goal is to learn about reading sales trends."
+    },
+    {
+      "elapsed_ms": 11895,
+      "event": "ignored_protocol_event",
+      "type": "History"
+    },
+    {
+      "elapsed_ms": 12262,
+      "event": "ignored_protocol_event",
+      "type": "LatencyReport"
+    },
+    {
+      "elapsed_ms": 12266,
+      "event": "ignored_protocol_event",
+      "type": "LatencyReport"
+    },
+    {
+      "elapsed_ms": 12674,
+      "event": "user_started_speaking"
+    },
+    {
+      "elapsed_ms": 14054,
+      "event": "ignored_protocol_event",
+      "type": "LatencyReport"
+    },
+    {
+      "elapsed_ms": 14058,
+      "event": "conversation_text",
+      "role": "user",
+      "behavior": "default",
+      "text": "Please guide me as a mentor."
+    },
+    {
+      "elapsed_ms": 14061,
+      "event": "ignored_protocol_event",
+      "type": "History"
+    },
+    {
+      "elapsed_ms": 14259,
+      "event": "ignored_protocol_event",
+      "type": "LatencyReport"
+    },
+    {
+      "elapsed_ms": 14261,
+      "event": "ignored_protocol_event",
+      "type": "LatencyReport"
+    },
+    {
+      "elapsed_ms": 26168,
+      "event": "provider_error",
+      "event_type": "Error",
+      "code": "CLIENT_MESSAGE_TIMEOUT",
+      "description": "We did not receive audio within our timeout. Please make sure you are sending binary messages containing user speech."
+    }
+  ],
+  "error": "CLIENT_MESSAGE_TIMEOUT",
+  "transport_error": null,
+  "recorded_at": "2026-12-22T13:27:17.313267+00:00",
+  "credential_recorded": false,
+  "notes": [
+    "SettingsApplied was awaited before streaming.",
+    "AgentAudioDone marks server audio completion, not verified user hearing.",
+    "A 0.5s trailing silence is declared, not teaching/user-speech time."
+  ]
+}

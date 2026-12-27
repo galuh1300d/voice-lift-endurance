@@ -1,0 +1,42 @@
+{
+  "scenario_version": "0.2",
+  "scenario_id": "voice-smoke-en-v0.2",
+  "role": "mentor",
+  "language": "en-US",
+  "target_duration_seconds": 12,
+  "objectives": [
+    "feed three real prerecorded English student audio files through an adapter",
+    "verify interrupted-playback acknowledgement rather than infer comfort"
+  ],
+  "turns": [
+    {
+      "turn_id": "smoke-anchor",
+      "at_seconds": 0,
+      "probe_type": "context_anchor",
+      "text": null,
+      "audio_path": "../assets/student/h01-context-anchor.mp3",
+      "metadata": {"asset_origin": "edge-tts", "audio_input": true}
+    },
+    {
+      "turn_id": "smoke-repeat",
+      "at_seconds": 4,
+      "probe_type": "repetition",
+      "text": null,
+      "audio_path": "../assets/student/h01-repetition.mp3",
+      "metadata": {"asset_origin": "edge-tts", "audio_input": true}
+    },
+    {
+      "turn_id": "smoke-interrupt",
+      "at_seconds": 8,
+      "probe_type": "interruption_recovery",
+      "text": null,
+      "audio_path": "../assets/student/h01-interruption-recovery.mp3",
+      "metadata": {
+        "asset_origin": "edge-tts",
+        "audio_input": true,
+        "interrupt_turn_id": "smoke-repeat",
+        "note": "adapter must stop active playback; a narrative interruption alone is not proof"
+      }
+    }
+  ]
+}
