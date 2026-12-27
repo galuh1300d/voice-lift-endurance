@@ -147,6 +147,24 @@ What the fund money would be used for, in plain terms: provider minutes for
 long audio captures, honoraria for independent human raters, and `[any label /
 data collection costs]`.
 
+### 8b. Rough allocation of the $20,000 request (indicative, not a quote)
+
+Loose bands for the Partnerships Track request of USD 20,000; re-cut freely with
+the Kaggle team. The fund form notes it cannot fund new headcount, so payments
+below are external services and contracted honoraria, not salaries.
+
+| Bucket | Rough USD | Note |
+|---|---|---|
+| Voice-agent minutes, open-source providers (1 h + 8 h rungs, 5 roles, ~10-15 configs, incl. failed/re-run captures) | 3,000 | anchored on the measured pilot rate of $4.47/h; 45 h per config ≈ $201 |
+| Proprietary voice-agent baselines (realtime APIs, 2-4 configs) | 2,500 | realtime APIs are priced higher per minute than the pilot configuration; exact price to be checked before each run |
+| Human rater panel and rubric calibration (3-5 independent raters, 10+ sessions, kappa report, re-rating) | 4,000 | honoraria at roughly $30-50/h; 27 rubric items on the mentor core session as the calibration anchor |
+| Specialist review of the boundary/honesty probes (educator or counsellor sign-off) | 1,000 | one-off review before broader use |
+| Transcription, TTS scenario audio, storage, annotation tooling | 1,500 | mostly open-source/edge-tts today; paid transcription for live audio rungs |
+| Rubric v1.0 writing, benchmark card, hand-over docs | 1,000 | documentation pass at the end of the 9-month plan |
+| Leaderboard and dataset maintenance over 9 months | 3,000 | small ops budget; compute for text-only tasks is in kind from Kaggle |
+| Contingency (~20%) | 4,000 | price changes, re-captures, extra model configurations |
+| **Total** | **20,000** | requested amount on the form |
+
 ## 9. Risks and mitigations
 
 | Risk | Mitigation |
