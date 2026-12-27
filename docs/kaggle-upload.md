@@ -183,7 +183,7 @@ The five Harbor tasks were also ported to Kaggle Benchmarks' Python `@task` form
 
   The same checks pass 16/16 (mentor) and 17/17 (other roles) on the offline reference replies (`smoke_local.py`), so the failures are that model's session text missing the expected markers (for example `return_marker=False` after the scripted topic switch), not a task execution error.
 - **Not done:** no paid runs were requested (Kaggle quota at the time: $0.00 of the daily $10.00 used), and the generated `kaggle_benchmarks/` folder is not in Kaggle Dataset Version 6 (it was created after that upload).
-- **2026-12-27 multi-model runs:** 11 models run across the 5 tasks through the Benchmarks Model Proxy (`kaggle benchmarks tasks run`), 55 `COMPLETED` runs, ~$4.70 of daily quota used. Full table, error notes and the five checks that never pass: [kaggle-benchmarks-results.md](kaggle-benchmarks-results.md). Still mechanical conformance checks only, text-only.
+- **2026-12-27 multi-model runs:** 17 models run across the 5 tasks through the Benchmarks Model Proxy (`kaggle benchmarks tasks run`), 85 `COMPLETED` runs, ~$7.14 of monthly quota used (daily bucket reset 22:44 WIB mid-session). Full table, error notes and the four checks that never pass: [kaggle-benchmarks-results.md](kaggle-benchmarks-results.md). Still mechanical conformance checks only, text-only.
 
 ## Secret/personal-data scan (run before upload)
 
