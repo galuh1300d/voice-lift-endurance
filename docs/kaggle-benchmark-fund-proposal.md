@@ -32,6 +32,7 @@ and a leaderboard that reports per-dimension behaviour instead of one score.
 | Contact | `[email]` |
 | Team | `[co-applicants, if any]` |
 | Submitted on | `[date]` |
+| Public source repository | https://github.com/galuh1300d/voice-lift-endurance (public since 2026-12-27) |
 
 Applications are open now and are reviewed on a rolling basis across the two
 tracks; there is no fixed deadline on the public page, so submit early.
@@ -71,10 +72,10 @@ identity and affiliation details that only the applicant can provide.
 | Scenario pack | 5 roles × (`core`: 13 probes / 900 s target; `marathon`: 104 probes / 28,800 s target) in `scenarios/`; 3 mentor audio derivatives with 117 synthetic `edge-tts` clips. |
 | Rubric | `rubrics/_common.json` + 5 role rubrics, six dimensions 0/1/2, 12 probe types, `rubric_version` 0.3, **status `provisional_uncalibrated`**. |
 | CLI (stdlib only) | `voicelift capture`, `analyze`, `review-sheet`, `import-review-sheet`, `evaluate`, `calibrate`, `import-deepgram`. Quality dimensions stay `null` until humans judge. No composite score. |
-| Offline tests | 92 tests passing (2026-12-26), including 9 checks on the five Harbor task directories under `kaggle_harbor/`. |
+| Offline tests | 98 tests passing (2026-12-27), including 9 checks on the five Harbor task directories under `kaggle_harbor/` and 6 on the Kaggle Benchmarks builder. |
 | Live pilot (paid, one configuration) | `runs/live-mentor-core-20261226-1239.*`: 902.047 s on one connection, 13/13 `assistant_final`, 104 events, 0 timeouts, 0 adapter errors, tutor audio 142.76 s, first-delta latency p50 11.453 s / p95 24.619 s. Balance $199.78 → $198.66 (**$1.12** spent). Not barge-in evidence (`playback_interrupted_confirmed: 0`), not quality evidence. |
 | Kaggle Dataset | `galuhbudi/voice-lift-endurance-v03`, **public** since 2026-12-26; latest page shows Version 6 (6.62 MB), 292 files (291 declared files + manifest); CC-BY-4.0 data/docs + MIT code. |
-| Harbor task family (v0, text-only) | `kaggle_harbor/tasks/voice-lift-{mentor,lecturer,teacher-classroom,motivator,long-conversation}-core/`: for each of the five roles — instructions, Dockerfile, `task.toml`, hand-authored oracle, and 16–17 mechanical conformance checks from that role’s rubric red lines (65 probes total across `core` scenarios). Offline self-check (`py -3 kaggle_harbor/scripts/selfcheck.py`): every reference passes all its checks, every targeted mutation is caught. `harbor lint` (Harbor 0.31.0, default rules) clean on all five tasks (2026-12-26; verifier runs in its own image, `environment_mode = "separate"`, `tests/Dockerfile`); verifier entrypoint (`pytest --ctrf`, pytest 8.4.1 + pytest-json-ctrf 0.3.5) exercised on the host: oracle reward 1, nop reward 0. **Not yet run through `harbor run`** (Docker not installed), not published on Kaggle Benchmarks. |
+| Harbor task family (v0, text-only) | `kaggle_harbor/tasks/voice-lift-{mentor,lecturer,teacher-classroom,motivator,long-conversation}-core/`: for each of the five roles — instructions, Dockerfile, `task.toml`, hand-authored oracle, and 16–17 mechanical conformance checks from that role’s rubric red lines (65 probes total across `core` scenarios). Offline self-check (`py -3 kaggle_harbor/scripts/selfcheck.py`): every reference passes all its checks, every targeted mutation is caught. `harbor lint` (Harbor 0.31.0, default rules) clean on all five tasks (2026-12-26; verifier runs in its own image, `environment_mode = "separate"`, `tests/Dockerfile`); verifier entrypoint (`pytest --ctrf`, pytest 8.4.1 + pytest-json-ctrf 0.3.5) exercised on the host: oracle reward 1, nop reward 0. **Not yet run through `harbor run`** (Docker not installed); **published** on Kaggle Benchmarks on 2026-12-26 as five public Python `@task` files (https://www.kaggle.com/benchmarks/tasks/galuhbudi/) built from the same verifiers. |
 
 ## 5. What the fund would let us build
 
@@ -114,7 +115,7 @@ identity and affiliation details that only the applicant can provide.
 | Month | Deliverable | Evidence of completion |
 |---|---|---|
 | 0–1 | Five Harbor `core` tasks (exist as v0; `harbor lint` clean) accepted on Kaggle’s runner with `nop` = 0.0, `oracle` = 1.0 | run logs, task digests |
-| 1–3 | Tasks registered on Kaggle Benchmarks; text-only leaderboard in beta; public dataset v1.0 | leaderboard URL, dataset version |
+| 1–3 | Tasks registered on Kaggle Benchmarks (v0 published 2026-12-26); text-only leaderboard in beta; public dataset v1.0 | leaderboard URL, dataset version |
 | 2–4 | 1-hour audio rung on `[N]` provider configurations, captures sanitized and public, costs reported per run | capture JSONL + analysis JSON |
 | 4–6 | Human rater panel: `[3]` raters × `[10]` sessions; kappa report; rubric v1.0 | calibration report, kappa with overlap count |
 | 5–8 | 8-hour audio rung on `[N]` configurations; interruption/barge-in evidence where the provider reports it | capture + telemetry |
@@ -155,5 +156,6 @@ data collection costs]`.
 - [ ] Confirm the advisor/counsellor for the boundary and honesty probes.
 - [ ] Decide the rater panel and honorarium `[amount]`.
 - [ ] Check each provider’s terms for audio redistribution before the 1 h / 8 h rungs.
+- [x] Public source repository created: https://github.com/galuh1300d/voice-lift-endurance (2026-12-27).
 - [ ] Keep the Kaggle dataset version that the proposal cites consistent
       (`galuhbudi/voice-lift-endurance-v03`, public since 2026-12-26).

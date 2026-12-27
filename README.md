@@ -2,6 +2,10 @@
 
 **Paket benchmark offline untuk mengaudit perilaku Voice AI dalam sesi panjang: mengajar, memberi kuliah, menjadi mentor, memotivasi, atau ngobrol panjang.**
 
+- Repo: https://github.com/galuh1300d/voice-lift-endurance
+- Kaggle Dataset: https://www.kaggle.com/datasets/galuhbudi/voice-lift-endurance-v03 (Version 6, public)
+- Kaggle Benchmarks: https://www.kaggle.com/benchmarks/tasks/galuhbudi/ (5 task publik, 2026-12-26)
+
 Pertanyaannya bukan “apakah Voice AI lebih baik daripada tutor manusia”. Tidak ada tutor manusia sebagai pembanding. Benchmark ini memakai **capture harness** dan **rubrik** untuk menguji satu model Voice:
 
 > Ketika waktu berjalan, murid mengulang pertanyaan, salah paham, mengoreksi, dan menginterupsi, apakah model tetap konsisten, sopan, koheren, dan tahu batas perannya?

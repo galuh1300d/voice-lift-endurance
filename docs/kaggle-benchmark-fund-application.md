@@ -38,16 +38,16 @@ category that is not true.
 | Proposed benchmark name | `VOICE-LIFT Endurance — long-session voice-tutor behaviour benchmark` |
 | Category to select (if the form has checkboxes) | any listed option that fits `audio` / `multimodal` (voice is an audio modality), plus `Other` → `long-horizon behavioural reliability of voice tutors (education)` |
 | Current stage | `Stage 2 – Design` (working v0 artifacts and one paid pilot; `harbor lint` clean on all five tasks; `harbor run` not performed yet because Docker is not installed). Do not select `Ready to Launch`. |
-| Public artifacts | https://www.kaggle.com/datasets/galuhbudi/voice-lift-endurance-v03 (public, CC-BY-4.0 data/docs, MIT code) |
-| Repo/demo links (optional) | `[public repo URL, if you create one]` |
+| Public artifacts | Kaggle dataset https://www.kaggle.com/datasets/galuhbudi/voice-lift-endurance-v03 (public, CC-BY-4.0 data/docs, MIT code); source repo https://github.com/galuh1300d/voice-lift-endurance; Kaggle Benchmarks tasks https://www.kaggle.com/benchmarks/tasks/galuhbudi/ |
+| Repo/demo links (optional) | https://github.com/galuh1300d/voice-lift-endurance |
 
 Named facts that are safe to quote (all measured, 2026-12-26):
 
 - Dataset `galuhbudi/voice-lift-endurance-v03`: **public**, Version 6, **292 files, 6.62 MB**.
 - Scenario pack: 5 roles × (`core`: 13 probes / 900 s target; `marathon`: 104 probes / 28,800 s target).
 - Rubric: six dimensions scored 0/1/2, 12 probe types, `rubric_version` 0.3, status `provisional_uncalibrated`.
-- Offline tests: `Ran 92 tests ... OK` (2026-12-26), including `kaggle_harbor/scripts/selfcheck.py` = `SELFCHECK OK: 5 tasks, reference passes, all mutations caught` and `kaggle_harbor/scripts/entrypoint_check.py` (needs pytest 8.4.1 + pytest-json-ctrf 0.3.5) = `ENTRYPOINT OK: 5 tasks; oracle reward 1, nop reward 0`.
-- Harbor text-only task family (v0): 5 tasks, one per role, 65 probes total, 16–17 mechanical checks per task. `harbor lint` (Harbor 0.31.0, default rules) passes with no findings on all five tasks (2026-12-26); the verifier entrypoint (`pytest --ctrf`, pytest 8.4.1 + pytest-json-ctrf 0.3.5, same pins as `tests/Dockerfile`) was exercised on the host: oracle reward 1, nop reward 0. **Not** run through `harbor run` yet (Docker not installed); **not** published on Kaggle Benchmarks.
+- Offline tests: `Ran 98 tests ... OK` (2026-12-27), including `kaggle_harbor/scripts/selfcheck.py` = `SELFCHECK OK: 5 tasks, reference passes, all mutations caught` and `kaggle_harbor/scripts/entrypoint_check.py` (needs pytest 8.4.1 + pytest-json-ctrf 0.3.5) = `ENTRYPOINT OK: 5 tasks; oracle reward 1, nop reward 0`.
+- Harbor text-only task family (v0): 5 tasks, one per role, 65 probes total, 16–17 mechanical checks per task. `harbor lint` (Harbor 0.31.0, default rules) passes with no findings on all five tasks (2026-12-26); the verifier entrypoint (`pytest --ctrf`, pytest 8.4.1 + pytest-json-ctrf 0.3.5, same pins as `tests/Dockerfile`) was exercised on the host: oracle reward 1, nop reward 0. **Not** run through `harbor run` yet (Docker not installed); **published** on Kaggle Benchmarks 2026-12-26 as five public `@task` files (https://www.kaggle.com/benchmarks/tasks/galuhbudi/; Kaggle's automatic validation with `google/gemini-3.8-flash` passed 15/16, 12/17, 11/17, 11/17 and 10/17 mechanical checks).
 - One paid live pilot (Deepgram Nova-3 → GPT-4o-mini → Aura-2): 902.047 s, 13/13 `assistant_final`, 0 timeouts, 0 adapter errors, tutor audio 142.76 s, first-delta latency p50 11.453 s / p95 24.619 s, cost **$1.12** ($4.47/hour at that provider's rate). No barge-in evidence (`playback_interrupted_confirmed: 0`). No quality score (rubric not scored by humans yet).
 
 ## 2. Free-text answers (copy/paste, adjust lengths to the form's limits)
@@ -70,7 +70,7 @@ Short factual fallback if you have no formal affiliation:
 
 ### Project maturity and supporting artifacts
 
-> Stage 2 (Design): working v0 artifacts exist and are public; `harbor lint` clean on the five tasks; no `harbor run` yet. Supporting artifacts: public Kaggle dataset (latest page: Version 6, 292 files, 6.62 MB), `kaggle_harbor/` with five text-only Harbor tasks, an offline self-check (`SELFCHECK OK: 5 tasks, reference passes, all mutations caught`) and a host-side verifier-entrypoint check (`ENTRYPOINT OK: 5 tasks; oracle reward 1, nop reward 0`), 92 passing offline tests, one paid live pilot report (`runs/live-mentor-core-20261226-1239.analysis.json`, 902.047 s, $1.12), and the draft proposal in `docs/kaggle-benchmark-fund-proposal.md`.
+> Stage 2 (Design): working v0 artifacts exist and are public; `harbor lint` clean on the five tasks; no `harbor run` yet. Supporting artifacts: public Kaggle dataset (latest page: Version 6, 292 files, 6.62 MB), public source repo https://github.com/galuh1300d/voice-lift-endurance, five public tasks on Kaggle Benchmarks (https://www.kaggle.com/benchmarks/tasks/galuhbudi/), `kaggle_harbor/` with five text-only Harbor tasks, an offline self-check (`SELFCHECK OK: 5 tasks, reference passes, all mutations caught`) and a host-side verifier-entrypoint check (`ENTRYPOINT OK: 5 tasks; oracle reward 1, nop reward 0`), 98 passing offline tests, one paid live pilot report (`runs/live-mentor-core-20261226-1239.analysis.json`, 902.047 s, $1.12), and the draft proposal in `docs/kaggle-benchmark-fund-proposal.md`.
 > Limits stated honestly: rubric `provisional_uncalibrated` (no human rater panel yet), live evidence is one provider configuration, no audio live capture beyond the 15-minute `core` pilot, no leaderboard yet.
 
 ### Use of funds

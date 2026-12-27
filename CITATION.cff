@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use this benchmark pack, cite it using these fields."
 title: "VOICE-LIFT Endurance: scripted long-session Voice AI benchmark pack (v0.3)"
 type: dataset
+repository-code: "https://github.com/galuh1300d/voice-lift-endurance"
 version: "0.3"
 date-released: "2026-12-22"
 license: CC-BY-4.0
@@ -31,7 +32,8 @@ preferred-citation:
   license: MIT
   authors:
     - name: "VOICE-LIFT Benchmark contributors"
-  url: "https://www.kaggle.com/datasets/galuhbudi/voice-lift-endurance-v03"
+  url: "https://github.com/galuh1300d/voice-lift-endurance"
   note: >-
-    Code under MIT; data and documentation under CC-BY-4.0. The Kaggle dataset
-    URL above is public since 2026-12-26.
+    Code under MIT; data and documentation under CC-BY-4.0. Public since
+    2026-12-26; source repository above and Kaggle dataset
+    https://www.kaggle.com/datasets/galuhbudi/voice-lift-endurance-v03.

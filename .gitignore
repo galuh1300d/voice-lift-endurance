@@ -24,4 +24,5 @@ dist/
 
 # Provider-generated audio in runs/ (not redistributed; summary JSON/JSONL stay)
 runs/**/*.wav
+runs/**/*.mp3
 
